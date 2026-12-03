@@ -21,5 +21,6 @@
 - [ ] Publish so rainbow opening reaches other devices
 
 - [x] Bundle 86 visually screened white-background photos, use large uncropped images, preserve card geometry, verify local pie without online photo service, and include source/review records; no upgrade recommended.
-- [ ] Complete the every-word offline photo pack: 573 targets lack suitable white-background photographs; waiting for word-matched images and therapist selection, with no arbitrary substitutes.
+- [ ] Complete the every-word offline photo pack: 516 of the previously audited 659 targets remain without local photographs; waiting for matching images and therapist selection, with no arbitrary substitutes.
 - [x] Configure native apps to start from their bundled web files rather than a remote website; verify every existing manifest photo is a valid local file.
+- [x] Integrate 57 uploaded p and b photos for 60 targets; verify all 30 core p words locally, inspect Pig/Apple/Ball cards, decode all additions offline, preserve cards, and exclude four mislabeled uploads.

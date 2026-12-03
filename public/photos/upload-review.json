@@ -1,0 +1,253 @@
+{
+  "added": {
+    "baby": {
+      "upload": "b1/Baby.png",
+      "src": "/photos/baby.webp"
+    },
+    "ball": {
+      "upload": "b1/Ball.png",
+      "src": "/photos/ball.webp"
+    },
+    "banana": {
+      "upload": "b1/Banana.png",
+      "src": "/photos/banana.webp"
+    },
+    "boo-boo": {
+      "upload": "b1/Band-Aid.png",
+      "src": "/photos/boo-boo.webp"
+    },
+    "bear": {
+      "upload": "b1/Bear.png",
+      "src": "/photos/bear.webp"
+    },
+    "bed": {
+      "upload": "b1/Bed.png",
+      "src": "/photos/bed.webp"
+    },
+    "bee": {
+      "upload": "b1/Bee.png",
+      "src": "/photos/bee.webp"
+    },
+    "belly": {
+      "upload": "b1/Belly.png",
+      "src": "/photos/belly.webp"
+    },
+    "big": {
+      "upload": "b1/Big.png",
+      "src": "/photos/big.webp"
+    },
+    "bin": {
+      "upload": "b1/Bin.png",
+      "src": "/photos/bin.webp"
+    },
+    "bird": {
+      "upload": "b1/Bird.png",
+      "src": "/photos/bird.webp"
+    },
+    "boat": {
+      "upload": "b1/Boat.png",
+      "src": "/photos/boat.webp"
+    },
+    "boo": {
+      "upload": "b1/Boo.png",
+      "src": "/photos/boo.webp"
+    },
+    "book": {
+      "upload": "b1/Book.png",
+      "src": "/photos/book.webp"
+    },
+    "butterfly": {
+      "upload": "b2/butterfly.png",
+      "src": "/photos/butterfly.webp"
+    },
+    "bye-bye": {
+      "upload": "b2/bye-bye.png",
+      "src": "/photos/bye-bye.webp"
+    },
+    "cab": {
+      "upload": "b2/cab.png",
+      "src": "/photos/cab.webp"
+    },
+    "cabin": {
+      "upload": "b2/cabin.png",
+      "src": "/photos/cabin.webp"
+    },
+    "cobweb": {
+      "upload": "b2/cobweb.png",
+      "src": "/photos/cobweb.webp"
+    },
+    "crab": {
+      "upload": "b2/crab.png",
+      "src": "/photos/crab.webp"
+    },
+    "cub": {
+      "upload": "b2/cub.png",
+      "src": "/photos/cub.webp"
+    },
+    "elbow": {
+      "upload": "b2/elbow.png",
+      "src": "/photos/elbow.webp"
+    },
+    "apple": {
+      "upload": "p/apple.png",
+      "src": "/photos/apple.webp"
+    },
+    "caterpillar": {
+      "upload": "p/caterpillar_infographic.png",
+      "src": "/photos/caterpillar.webp"
+    },
+    "copper": {
+      "upload": "p/copper.png",
+      "src": "/photos/copper.webp"
+    },
+    "happy": {
+      "upload": "p/happy.png",
+      "src": "/photos/happy.webp"
+    },
+    "helicopter": {
+      "upload": "p/helicopter.png",
+      "src": "/photos/helicopter.webp"
+    },
+    "hippo": {
+      "upload": "p/hippo.png",
+      "src": "/photos/hippo.webp"
+    },
+    "hop": {
+      "upload": "p/hop.png",
+      "src": "/photos/hop.webp"
+    },
+    "lollipop": {
+      "upload": "p/lollipop.png",
+      "src": "/photos/lollipop.webp"
+    },
+    "pajama": {
+      "upload": "p/pajama.png",
+      "src": "/photos/pajama.webp"
+    },
+    "paper": {
+      "upload": "p/paper.png",
+      "src": "/photos/paper.webp"
+    },
+    "pat": {
+      "upload": "p/pat.png",
+      "src": "/photos/pat.webp"
+    },
+    "pea": {
+      "upload": "p/pea.png",
+      "src": "/photos/pea.webp"
+    },
+    "pencil": {
+      "upload": "p/pencil.png",
+      "src": "/photos/pencil.webp"
+    },
+    "penguin": {
+      "upload": "p/penguin.png",
+      "src": "/photos/penguin.webp"
+    },
+    "piano": {
+      "upload": "p/piano_keyboard.png",
+      "src": "/photos/piano.webp"
+    },
+    "pig": {
+      "upload": "p/pig.png",
+      "src": "/photos/pig.webp"
+    },
+    "pillow": {
+      "upload": "p/pillow.png",
+      "src": "/photos/pillow.webp"
+    },
+    "pin": {
+      "upload": "p/pin.png",
+      "src": "/photos/pin.webp"
+    },
+    "pizza": {
+      "upload": "p/pizza.png",
+      "src": "/photos/pizza.webp"
+    },
+    "pony": {
+      "upload": "p/pony.png",
+      "src": "/photos/pony.webp"
+    },
+    "popcorn": {
+      "upload": "p/popcorn.png",
+      "src": "/photos/popcorn.webp"
+    },
+    "poppy": {
+      "upload": "p/poppy.png",
+      "src": "/photos/poppy.webp"
+    },
+    "potato": {
+      "upload": "p/potato.png",
+      "src": "/photos/potato.webp"
+    },
+    "potty": {
+      "upload": "p/potty.png",
+      "src": "/photos/potty.webp"
+    },
+    "puppy": {
+      "upload": "p/puppy.png",
+      "src": "/photos/puppy.webp"
+    },
+    "soap": {
+      "upload": "p/soap.png",
+      "src": "/photos/soap.webp"
+    },
+    "stop": {
+      "upload": "p/stop.png",
+      "src": "/photos/stop.webp"
+    },
+    "zipper": {
+      "upload": "p/zipper.png",
+      "src": "/photos/zipper.webp"
+    },
+    "mop": {
+      "upload": "new/Blue-Handled Cotton Mop.png",
+      "src": "/photos/mop.webp"
+    },
+    "pear": {
+      "upload": "new/Dewy Blush Pear with Leaf.png",
+      "src": "/photos/pear.webp"
+    },
+    "sheep": {
+      "upload": "new/Fluffy White Sheep Portrait.png",
+      "src": "/photos/sheep.webp"
+    },
+    "cup": {
+      "upload": "new/Glossy Teal Mug on White.png",
+      "src": "/photos/cup.webp"
+    },
+    "zip": {
+      "upload": "new/Navy Blue Zipper with Gold Hardware.png",
+      "src": "/photos/zip.webp"
+    },
+    "pepper": {
+      "upload": "new/file_0000000025fc82119947351bfbd9db9c.png",
+      "src": "/photos/pepper.webp"
+    },
+    "cap": {
+      "upload": "new/file_00000000f6e08207ae3632449886342c.png",
+      "src": "/photos/cap.webp"
+    },
+    "pup": {
+      "aliasOf": "puppy",
+      "src": "/photos/puppy.webp"
+    },
+    "puppy dog": {
+      "aliasOf": "puppy",
+      "src": "/photos/puppy.webp"
+    },
+    "bye": {
+      "aliasOf": "bye-bye",
+      "src": "/photos/bye-bye.webp"
+    }
+  },
+  "rejected": {
+    "b1/Bat.png": "Shows pajamas, not a bat",
+    "b2/bus.png": "Shows a book, not a bus",
+    "b2/cabbage.png": "Shows a child saying boo, not cabbage",
+    "b2/cob.png": "Shows pizza, not a corn cob"
+  },
+  "duplicates": [
+    "p/white_pony.png (same as pony.png)"
+  ]
+}

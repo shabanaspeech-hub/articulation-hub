@@ -1,18 +1,108 @@
 {
+  "apple": {
+    "src": "/photos/apple.webp",
+    "source": "User-uploaded p/apple.png",
+    "tags": "apple",
+    "assetPointer": "src/assets/word-photos/apple.webp.asset.json"
+  },
+  "baby": {
+    "src": "/photos/baby.webp",
+    "source": "User-uploaded b1/Baby.png",
+    "tags": "baby",
+    "assetPointer": "src/assets/word-photos/baby.webp.asset.json"
+  },
+  "ball": {
+    "src": "/photos/ball.webp",
+    "source": "User-uploaded b1/Ball.png",
+    "tags": "ball",
+    "assetPointer": "src/assets/word-photos/ball.webp.asset.json"
+  },
+  "banana": {
+    "src": "/photos/banana.webp",
+    "source": "User-uploaded b1/Banana.png",
+    "tags": "banana",
+    "assetPointer": "src/assets/word-photos/banana.webp.asset.json"
+  },
+  "bear": {
+    "src": "/photos/bear.webp",
+    "source": "User-uploaded b1/Bear.png",
+    "tags": "bear",
+    "assetPointer": "src/assets/word-photos/bear.webp.asset.json"
+  },
+  "bed": {
+    "src": "/photos/bed.webp",
+    "source": "User-uploaded b1/Bed.png",
+    "tags": "bed",
+    "assetPointer": "src/assets/word-photos/bed.webp.asset.json"
+  },
+  "bee": {
+    "src": "/photos/bee.webp",
+    "source": "User-uploaded b1/Bee.png",
+    "tags": "bee",
+    "assetPointer": "src/assets/word-photos/bee.webp.asset.json"
+  },
+  "belly": {
+    "src": "/photos/belly.webp",
+    "source": "User-uploaded b1/Belly.png",
+    "tags": "belly",
+    "assetPointer": "src/assets/word-photos/belly.webp.asset.json"
+  },
   "bib": {
     "src": "/photos/bib.webp",
     "source": "https://pixabay.com/photos/bib-bandanas-accessory-bebe-591181/",
     "tags": "bib, bandanas, accessory, bebe, bib, bib, bib, bib, bib"
+  },
+  "big": {
+    "src": "/photos/big.webp",
+    "source": "User-uploaded b1/Big.png",
+    "tags": "big",
+    "assetPointer": "src/assets/word-photos/big.webp.asset.json"
   },
   "bike": {
     "src": "/photos/bike.webp",
     "source": "https://pixabay.com/photos/kid-bike-boy-isolated-activity-164576/",
     "tags": "kid, bike, boy, isolated, activity, white, years, practice, beautiful wallpaper, happiness, stand, sportsman, people, helmet, active, recreation, cycle, protection, youth, lifestyle, young, protect, look, hobby, background, child, bicycle, sportswear, sport, happy, iphone wallpaper"
   },
+  "bin": {
+    "src": "/photos/bin.webp",
+    "source": "User-uploaded b1/Bin.png",
+    "tags": "bin",
+    "assetPointer": "src/assets/word-photos/bin.webp.asset.json"
+  },
+  "bird": {
+    "src": "/photos/bird.webp",
+    "source": "User-uploaded b1/Bird.png",
+    "tags": "bird",
+    "assetPointer": "src/assets/word-photos/bird.webp.asset.json"
+  },
   "block": {
     "src": "/photos/block.webp",
     "source": "https://pixabay.com/photos/toys-lego-bricks-lego-bricks-5993702/",
     "tags": "toys, lego, bricks, lego bricks, colorful, children's toys, plastic toys, build, construction, blocks, isolated, lego, lego, lego, lego, lego, lego bricks"
+  },
+  "boat": {
+    "src": "/photos/boat.webp",
+    "source": "User-uploaded b1/Boat.png",
+    "tags": "boat",
+    "assetPointer": "src/assets/word-photos/boat.webp.asset.json"
+  },
+  "boo": {
+    "src": "/photos/boo.webp",
+    "source": "User-uploaded b1/Boo.png",
+    "tags": "boo",
+    "assetPointer": "src/assets/word-photos/boo.webp.asset.json"
+  },
+  "boo-boo": {
+    "src": "/photos/boo-boo.webp",
+    "source": "User-uploaded b1/Band-Aid.png",
+    "tags": "boo-boo",
+    "assetPointer": "src/assets/word-photos/boo-boo.webp.asset.json"
+  },
+  "book": {
+    "src": "/photos/book.webp",
+    "source": "User-uploaded b1/Book.png",
+    "tags": "book",
+    "assetPointer": "src/assets/word-photos/book.webp.asset.json"
   },
   "broom": {
     "src": "/photos/broom.webp",
@@ -29,10 +119,52 @@
     "source": "https://pixabay.com/photos/butter-knife-ingredient-food-4872619/",
     "tags": "butter, knife, ingredient, food, product, fat, eating, white, yellow, cholesterol, kitchen, utensil, margarine, open, pruduct, spread, produce, preparation, organic, nature, portion, cooking, creamy, fresh, dairy, margarine, margarine, margarine, margarine, margarine"
   },
+  "butterfly": {
+    "src": "/photos/butterfly.webp",
+    "source": "User-uploaded b2/butterfly.png",
+    "tags": "butterfly",
+    "assetPointer": "src/assets/word-photos/butterfly.webp.asset.json"
+  },
+  "bye": {
+    "src": "/photos/bye-bye.webp",
+    "source": "User-uploaded b2/bye-bye.png",
+    "tags": "bye-bye",
+    "assetPointer": "src/assets/word-photos/bye-bye.webp.asset.json"
+  },
+  "bye-bye": {
+    "src": "/photos/bye-bye.webp",
+    "source": "User-uploaded b2/bye-bye.png",
+    "tags": "bye-bye",
+    "assetPointer": "src/assets/word-photos/bye-bye.webp.asset.json"
+  },
+  "cab": {
+    "src": "/photos/cab.webp",
+    "source": "User-uploaded b2/cab.png",
+    "tags": "cab",
+    "assetPointer": "src/assets/word-photos/cab.webp.asset.json"
+  },
+  "cabin": {
+    "src": "/photos/cabin.webp",
+    "source": "User-uploaded b2/cabin.png",
+    "tags": "cabin",
+    "assetPointer": "src/assets/word-photos/cabin.webp.asset.json"
+  },
   "cake": {
     "src": "/photos/cake.webp",
     "source": "https://pixabay.com/photos/cakes-to-bake-chocolate-strawberry-1776661/",
     "tags": "cakes, to bake, chocolate, strawberry, cream, sweet, decoration, sugar, yummy, meal, enjoy, dessert, birthday cake, sweetness, cakes, cakes, birthday cake, birthday cake, birthday cake, birthday cake, birthday cake"
+  },
+  "cap": {
+    "src": "/photos/cap.webp",
+    "source": "User-uploaded new/file_00000000f6e08207ae3632449886342c.png",
+    "tags": "cap",
+    "assetPointer": "src/assets/word-photos/cap.webp.asset.json"
+  },
+  "caterpillar": {
+    "src": "/photos/caterpillar.webp",
+    "source": "User-uploaded p/caterpillar_infographic.png",
+    "tags": "caterpillar",
+    "assetPointer": "src/assets/word-photos/caterpillar-clean.webp.asset.json"
   },
   "chain": {
     "src": "/photos/chain.webp",
@@ -59,15 +191,40 @@
     "source": "https://pixabay.com/photos/corn-cob-yellow-isolated-10154991/",
     "tags": "corn, cob, free background, full hd wallpaper, yellow, isolated, background, no people, fresh, 4k wallpaper, beautiful wallpaper, vegetable, laptop wallpaper, organic, raw, hd wallpaper, food, agriculture, ingredient, windows wallpaper, wallpaper hd, healthy, sweetcorn, maize, wallpaper 4k, cool backgrounds, harvest, desktop backgrounds, studio, 4k wallpaper 1920x1080, photography, nutrition, mac wallpaper, free wallpaper, ai generated"
   },
+  "cobweb": {
+    "src": "/photos/cobweb.webp",
+    "source": "User-uploaded b2/cobweb.png",
+    "tags": "cobweb",
+    "assetPointer": "src/assets/word-photos/cobweb.webp.asset.json"
+  },
   "cocoa": {
     "src": "/photos/cocoa.webp",
     "source": "https://pixabay.com/photos/cocoa-pod-cocoa-beans-fruit-dried-10427626/",
     "tags": "cocoa pod, cocoa beans, fruit, dried, dried cocoa pod, nature, traditional ingredient, botany, organic, agriculture, food component, cocoa market, shell, food industry, seeds, tropical, jungle, version, exotic, nutrition, greenhouse"
   },
+  "copper": {
+    "src": "/photos/copper.webp",
+    "source": "User-uploaded p/copper.png",
+    "tags": "copper",
+    "assetPointer": "src/assets/word-photos/copper.webp.asset.json"
+  },
   "crab": {
     "src": "/photos/crab.webp",
-    "source": "https://pixabay.com/photos/green-crab-spider-diaea-dorsata-4819571/",
-    "tags": "green crab spider, diaea dorsata, backdrop, isolated, cut out, gray background, studio, resting, idyllic, relaxation, perfect estonia, summer, parasite, bug, wildlife, outdoor, nature, examine, explore, study, small, little, tiny"
+    "source": "User-uploaded b2/crab.png",
+    "tags": "crab",
+    "assetPointer": "src/assets/word-photos/crab.webp.asset.json"
+  },
+  "cub": {
+    "src": "/photos/cub.webp",
+    "source": "User-uploaded b2/cub.png",
+    "tags": "cub",
+    "assetPointer": "src/assets/word-photos/cub.webp.asset.json"
+  },
+  "cup": {
+    "src": "/photos/cup.webp",
+    "source": "User-uploaded new/Glossy Teal Mug on White.png",
+    "tags": "cup",
+    "assetPointer": "src/assets/word-photos/cup.webp.asset.json"
   },
   "diaper": {
     "src": "/photos/diaper.webp",
@@ -113,6 +270,12 @@
     "src": "/photos/drum.webp",
     "source": "https://pixabay.com/photos/drum-musical-instrument-6601209/",
     "tags": "drum, musical instrument, percussion instrument, isolated, drum, drum, drum, drum, drum"
+  },
+  "elbow": {
+    "src": "/photos/elbow.webp",
+    "source": "User-uploaded b2/elbow.png",
+    "tags": "elbow",
+    "assetPointer": "src/assets/word-photos/elbow-clean.webp.asset.json"
   },
   "fan": {
     "src": "/photos/fan.webp",
@@ -169,6 +332,24 @@
     "source": "https://pixabay.com/photos/claw-hammer-hammer-tool-2202195/",
     "tags": "claw hammer, hammer, tool, construction, work, repair, carpentry, build, hardware, hammer, hammer, hammer, hammer, hammer"
   },
+  "happy": {
+    "src": "/photos/happy.webp",
+    "source": "User-uploaded p/happy.png",
+    "tags": "happy",
+    "assetPointer": "src/assets/word-photos/happy.webp.asset.json"
+  },
+  "helicopter": {
+    "src": "/photos/helicopter.webp",
+    "source": "User-uploaded p/helicopter.png",
+    "tags": "helicopter",
+    "assetPointer": "src/assets/word-photos/helicopter.webp.asset.json"
+  },
+  "hippo": {
+    "src": "/photos/hippo.webp",
+    "source": "User-uploaded p/hippo.png",
+    "tags": "hippo",
+    "assetPointer": "src/assets/word-photos/hippo.webp.asset.json"
+  },
   "hive": {
     "src": "/photos/hive.webp",
     "source": "https://pixabay.com/photos/bee-hive-honey-insect-work-breed-1555485/",
@@ -183,6 +364,12 @@
     "src": "/photos/hook.webp",
     "source": "https://pixabay.com/photos/fishing-sharp-hook-metal-hobbies-4872643/",
     "tags": "fishing, sharp, beautiful wallpaper, 4k wallpaper 1920x1080, nature, cool backgrounds, hook, metal, wallpaper 4k, hobbies, steel, equipment, catching, background, chrome, fish, single, windows wallpaper, laptop wallpaper, wallpaper hd, mac wallpaper, desktop backgrounds, sport, 4k wallpaper, free wallpaper, leisure, activity, pursuit, recreational, hd wallpaper, shape, full hd wallpaper, stainless, fishinghook, free background, bait"
+  },
+  "hop": {
+    "src": "/photos/hop.webp",
+    "source": "User-uploaded p/hop.png",
+    "tags": "hop",
+    "assetPointer": "src/assets/word-photos/hop.webp.asset.json"
   },
   "house": {
     "src": "/photos/house.webp",
@@ -244,6 +431,12 @@
     "source": "https://pixabay.com/photos/padlock-blue-pink-yellow-lock-2085188/",
     "tags": "padlock, blue, pink, yellow, lock, combination lock, colors, travel, v\u00e4skl\u00e5s, padlock, lock, combination lock, combination lock, combination lock, combination lock, combination lock"
   },
+  "lollipop": {
+    "src": "/photos/lollipop.webp",
+    "source": "User-uploaded p/lollipop.png",
+    "tags": "lollipop",
+    "assetPointer": "src/assets/word-photos/lollipop.webp.asset.json"
+  },
   "lunch": {
     "src": "/photos/lunch.webp",
     "source": "https://pixabay.com/photos/sandwich-food-bread-lunch-snack-451403/",
@@ -279,6 +472,12 @@
     "source": "https://pixabay.com/photos/cent-50-euro-coin-currency-europe-400248/",
     "tags": "cent, 50, euro, coin, currency, europe, icon, money, symbol, wealth, business, finance, profit, revenue, bank, deposit, incentive, investment, isolated, euro, euro, coin, coin, coin, coin, coin, money, money, money, money"
   },
+  "mop": {
+    "src": "/photos/mop.webp",
+    "source": "User-uploaded new/Blue-Handled Cotton Mop.png",
+    "tags": "mop",
+    "assetPointer": "src/assets/word-photos/mop.webp.asset.json"
+  },
   "muffin": {
     "src": "/photos/muffin.webp",
     "source": "https://pixabay.com/photos/cupcake-chocolate-sweets-dessert-261666/",
@@ -309,6 +508,12 @@
     "source": "https://pixabay.com/photos/olive-oil-leaf-plant-eat-food-2657696/",
     "tags": "olive, oil, nature, leaf, plant, eat, food, mediterranean, green, table, decoration"
   },
+  "pajama": {
+    "src": "/photos/pajama.webp",
+    "source": "User-uploaded p/pajama.png",
+    "tags": "pajama",
+    "assetPointer": "src/assets/word-photos/pajama.webp.asset.json"
+  },
   "panda": {
     "src": "/photos/panda.webp",
     "source": "https://pixabay.com/photos/panda-animal-bear-black-and-white-10412333/",
@@ -319,25 +524,135 @@
     "source": "https://pixabay.com/photos/fruit-papaya-halved-1476989/",
     "tags": "fruit, papaya, halved, papaya, papaya, papaya, papaya, papaya"
   },
+  "paper": {
+    "src": "/photos/paper.webp",
+    "source": "User-uploaded p/paper.png",
+    "tags": "paper",
+    "assetPointer": "src/assets/word-photos/paper.webp.asset.json"
+  },
   "parrot": {
     "src": "/photos/parrot.webp",
     "source": "https://pixabay.com/photos/animal-ara-macao-beak-bird-84485/",
     "tags": "animal, ara macao, beak, bird, colorful, fauna, feather, isolated, scarlet macaw, parrot, plumage, red, tropical, nature, white, wildlife"
+  },
+  "pat": {
+    "src": "/photos/pat.webp",
+    "source": "User-uploaded p/pat.png",
+    "tags": "pat",
+    "assetPointer": "src/assets/word-photos/pat.webp.asset.json"
+  },
+  "pea": {
+    "src": "/photos/pea.webp",
+    "source": "User-uploaded p/pea.png",
+    "tags": "pea",
+    "assetPointer": "src/assets/word-photos/pea.webp.asset.json"
+  },
+  "pear": {
+    "src": "/photos/pear.webp",
+    "source": "User-uploaded new/Dewy Blush Pear with Leaf.png",
+    "tags": "pear",
+    "assetPointer": "src/assets/word-photos/pear.webp.asset.json"
+  },
+  "pencil": {
+    "src": "/photos/pencil.webp",
+    "source": "User-uploaded p/pencil.png",
+    "tags": "pencil",
+    "assetPointer": "src/assets/word-photos/pencil.webp.asset.json"
+  },
+  "penguin": {
+    "src": "/photos/penguin.webp",
+    "source": "User-uploaded p/penguin.png",
+    "tags": "penguin",
+    "assetPointer": "src/assets/word-photos/penguin.webp.asset.json"
+  },
+  "pepper": {
+    "src": "/photos/pepper.webp",
+    "source": "User-uploaded new/file_0000000025fc82119947351bfbd9db9c.png",
+    "tags": "pepper",
+    "assetPointer": "src/assets/word-photos/pepper.webp.asset.json"
+  },
+  "piano": {
+    "src": "/photos/piano.webp",
+    "source": "User-uploaded p/piano_keyboard.png",
+    "tags": "piano",
+    "assetPointer": "src/assets/word-photos/piano.webp.asset.json"
   },
   "pie": {
     "src": "/photos/pie.webp",
     "source": "https://pixabay.com/photos/cake-pastry-sweet-sugar-unhealthy-2201882/",
     "tags": "cake, pastry, sweet, sugar, unhealthy, food, fat, diet, delicious, pumpkin pie, slice, pumpkin pie, pumpkin pie, pumpkin pie, pumpkin pie, pumpkin pie"
   },
+  "pig": {
+    "src": "/photos/pig.webp",
+    "source": "User-uploaded p/pig.png",
+    "tags": "pig",
+    "assetPointer": "src/assets/word-photos/pig.webp.asset.json"
+  },
+  "pillow": {
+    "src": "/photos/pillow.webp",
+    "source": "User-uploaded p/pillow.png",
+    "tags": "pillow",
+    "assetPointer": "src/assets/word-photos/pillow.webp.asset.json"
+  },
+  "pin": {
+    "src": "/photos/pin.webp",
+    "source": "User-uploaded p/pin.png",
+    "tags": "pin",
+    "assetPointer": "src/assets/word-photos/pin.webp.asset.json"
+  },
+  "pizza": {
+    "src": "/photos/pizza.webp",
+    "source": "User-uploaded p/pizza.png",
+    "tags": "pizza",
+    "assetPointer": "src/assets/word-photos/pizza.webp.asset.json"
+  },
+  "pony": {
+    "src": "/photos/pony.webp",
+    "source": "User-uploaded p/pony.png",
+    "tags": "pony",
+    "assetPointer": "src/assets/word-photos/pony.webp.asset.json"
+  },
+  "popcorn": {
+    "src": "/photos/popcorn.webp",
+    "source": "User-uploaded p/popcorn.png",
+    "tags": "popcorn",
+    "assetPointer": "src/assets/word-photos/popcorn.webp.asset.json"
+  },
+  "poppy": {
+    "src": "/photos/poppy.webp",
+    "source": "User-uploaded p/poppy.png",
+    "tags": "poppy",
+    "assetPointer": "src/assets/word-photos/poppy.webp.asset.json"
+  },
+  "potato": {
+    "src": "/photos/potato.webp",
+    "source": "User-uploaded p/potato.png",
+    "tags": "potato",
+    "assetPointer": "src/assets/word-photos/potato.webp.asset.json"
+  },
+  "potty": {
+    "src": "/photos/potty.webp",
+    "source": "User-uploaded p/potty.png",
+    "tags": "potty",
+    "assetPointer": "src/assets/word-photos/potty.webp.asset.json"
+  },
+  "pup": {
+    "src": "/photos/puppy.webp",
+    "source": "User-uploaded p/puppy.png",
+    "tags": "puppy",
+    "assetPointer": "src/assets/word-photos/puppy.webp.asset.json"
+  },
   "puppy": {
     "src": "/photos/puppy.webp",
-    "source": "https://pixabay.com/photos/dachshund-dog-pair-two-dogs-10570441/",
-    "tags": "dachshund, dog, pair, two dogs, friendship, loving, cuddling, nose to nose, long fur, animal, cute, pet, puppies, animal portrait, white background"
+    "source": "User-uploaded p/puppy.png",
+    "tags": "puppy",
+    "assetPointer": "src/assets/word-photos/puppy.webp.asset.json"
   },
   "puppy dog": {
-    "src": "/photos/puppy-dog.webp",
-    "source": "https://pixabay.com/photos/dachshund-dog-pair-two-dogs-10570441/",
-    "tags": "dachshund, dog, pair, two dogs, friendship, loving, cuddling, nose to nose, long fur, animal, cute, pet, puppies, animal portrait, white background"
+    "src": "/photos/puppy.webp",
+    "source": "User-uploaded p/puppy.png",
+    "tags": "puppy",
+    "assetPointer": "src/assets/word-photos/puppy.webp.asset.json"
   },
   "rope": {
     "src": "/photos/rope.webp",
@@ -364,6 +679,12 @@
     "source": "https://pixabay.com/photos/scissors-cut-kitchen-tool-2202235/",
     "tags": "scissors, cut, kitchen, tool, equipment, sharp, cutting, blade, scissors, scissors, scissors, scissors, scissors"
   },
+  "sheep": {
+    "src": "/photos/sheep.webp",
+    "source": "User-uploaded new/Fluffy White Sheep Portrait.png",
+    "tags": "sheep",
+    "assetPointer": "src/assets/word-photos/sheep.webp.asset.json"
+  },
   "ship": {
     "src": "/photos/ship.webp",
     "source": "https://pixabay.com/photos/boat-ship-sea-water-ocean-travel-2410797/",
@@ -379,6 +700,12 @@
     "source": "https://pixabay.com/photos/slippers-children-fun-cute-meadow-3110698/",
     "tags": "slippers, children, fun, cute, meadow, motives, pink, girl, slippers, slippers, slippers, slippers, slippers"
   },
+  "soap": {
+    "src": "/photos/soap.webp",
+    "source": "User-uploaded p/soap.png",
+    "tags": "soap",
+    "assetPointer": "src/assets/word-photos/soap.webp.asset.json"
+  },
   "sock": {
     "src": "/photos/sock.webp",
     "source": "https://pixabay.com/photos/sock-socks-colors-colours-colorful-4330279/",
@@ -393,6 +720,12 @@
     "src": "/photos/squash.webp",
     "source": "https://pixabay.com/photos/autumn-butternut-squash-diet-food-72295/",
     "tags": "autumn, butternut squash, diet, food, fresh, gourd, healthy, ingredient, isolated, nutty, organic, pumpkin, raw, ripe, seasonal, vegetable, vegetarian, white, whole, gourd, gourd, gourd, gourd, gourd, pumpkin"
+  },
+  "stop": {
+    "src": "/photos/stop.webp",
+    "source": "User-uploaded p/stop.png",
+    "tags": "stop",
+    "assetPointer": "src/assets/word-photos/stop.webp.asset.json"
   },
   "stretch": {
     "src": "/photos/stretch.webp",
@@ -423,6 +756,18 @@
     "src": "/photos/wagon.webp",
     "source": "https://pixabay.com/photos/train-log-cart-passenger-train-590466/",
     "tags": "train, log cart, passenger train, goods wagons, toy, gift, christmas gift, old, antique, collector's item, m\u00e4rklin, metal, technology, iron, black, green, gray, toy maker, swabian, market leader, m\u00e4rklin metal, toy story, train, train, train, train, train, toy"
+  },
+  "zip": {
+    "src": "/photos/zip.webp",
+    "source": "User-uploaded new/Navy Blue Zipper with Gold Hardware.png",
+    "tags": "zip",
+    "assetPointer": "src/assets/word-photos/zip.webp.asset.json"
+  },
+  "zipper": {
+    "src": "/photos/zipper.webp",
+    "source": "User-uploaded p/zipper.png",
+    "tags": "zipper",
+    "assetPointer": "src/assets/word-photos/zipper.webp.asset.json"
   },
   "zucchini": {
     "src": "/photos/zucchini.webp",

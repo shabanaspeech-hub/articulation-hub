@@ -11,3 +11,4 @@
 - Capacitor loads the bundled web build (webDir dist) without a remote server URL so native apps can start offline; native folders are generated locally by the owner, not committed from the sandbox.
 - Keep the syllable-shape word inventory in syllableInventory (classified by spoken structure, not spelling) and show it via the Motor 'shapes' level, so it stays independent of per-sound levels and audio.
 - WordPicture/wordPhotos prefer the bundled localWordPhotos manifest and precached public/photos WebP files, retaining Pixabay lookups only for missing targets; render uncropped subjects and no emoji substitutes so offline photos remain stable and missing images are explicit.
+- Uploaded word-photo asset pointers record provenance; retain explicit public/photos copies for offline packaging and audit actual subjects in upload-review before linking filenames, so mislabeled uploads cannot silently replace correct photos.
