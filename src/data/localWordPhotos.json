@@ -2639,5 +2639,611 @@
     "source": "User-uploaded B_words_requested_partial.zip/web.png",
     "tags": "web",
     "assetPointer": "src/assets/word-photos/web.webp.asset.json"
+  },
+  "pedal": {
+    "src": "/photos/pedal.webp",
+    "source": "User-uploaded image-31.png (reviewed native-resolution crop)",
+    "tags": "pedal",
+    "assetPointer": "src/assets/word-photos/pedal-remaining.webp.asset.json"
+  },
+  "cloud": {
+    "src": "/photos/cloud.webp",
+    "source": "User-uploaded image-31.png (reviewed native-resolution crop)",
+    "tags": "cloud",
+    "assetPointer": "src/assets/word-photos/cloud-remaining.webp.asset.json"
+  },
+  "hand": {
+    "src": "/photos/hand.webp",
+    "source": "User-uploaded image-31.png (reviewed native-resolution crop)",
+    "tags": "hand",
+    "assetPointer": "src/assets/word-photos/hand-remaining.webp.asset.json"
+  },
+  "food": {
+    "src": "/photos/food.webp",
+    "source": "User-uploaded image-31.png (reviewed native-resolution crop)",
+    "tags": "food",
+    "assetPointer": "src/assets/word-photos/food-remaining.webp.asset.json"
+  },
+  "road": {
+    "src": "/photos/road.webp",
+    "source": "User-uploaded image-31.png (reviewed native-resolution crop)",
+    "tags": "road",
+    "assetPointer": "src/assets/word-photos/road-remaining.webp.asset.json"
+  },
+  "red": {
+    "src": "/photos/red.webp",
+    "source": "User-uploaded image-31.png (reviewed native-resolution crop)",
+    "tags": "red",
+    "assetPointer": "src/assets/word-photos/red-remaining.webp.asset.json"
+  },
+  "sled": {
+    "src": "/photos/sled.webp",
+    "source": "User-uploaded image-31.png (reviewed native-resolution crop)",
+    "tags": "sled",
+    "assetPointer": "src/assets/word-photos/sled-remaining.webp.asset.json"
+  },
+  "head": {
+    "src": "/photos/head.webp",
+    "source": "User-uploaded image-31.png (reviewed native-resolution crop)",
+    "tags": "head",
+    "assetPointer": "src/assets/word-photos/head-remaining.webp.asset.json"
+  },
+  "dog": {
+    "src": "/photos/dog.webp",
+    "source": "User-uploaded image-32.png (reviewed native-resolution crop)",
+    "tags": "dog",
+    "assetPointer": "src/assets/word-photos/dog-remaining.webp.asset.json"
+  },
+  "desk": {
+    "src": "/photos/desk.webp",
+    "source": "User-uploaded image-32.png (reviewed native-resolution crop)",
+    "tags": "desk",
+    "assetPointer": "src/assets/word-photos/desk-remaining.webp.asset.json"
+  },
+  "spider": {
+    "src": "/photos/spider.webp",
+    "source": "User-uploaded image-32.png (reviewed native-resolution crop)",
+    "tags": "spider",
+    "assetPointer": "src/assets/word-photos/spider-remaining.webp.asset.json"
+  },
+  "puddle": {
+    "src": "/photos/puddle.webp",
+    "source": "User-uploaded image-32.png (reviewed native-resolution crop)",
+    "tags": "puddle",
+    "assetPointer": "src/assets/word-photos/puddle-remaining.webp.asset.json"
+  },
+  "saddle": {
+    "src": "/photos/saddle.webp",
+    "source": "User-uploaded image-32.png (reviewed native-resolution crop)",
+    "tags": "saddle",
+    "assetPointer": "src/assets/word-photos/saddle-remaining.webp.asset.json"
+  },
+  "window": {
+    "src": "/photos/window.webp",
+    "source": "User-uploaded image-32.png (reviewed native-resolution crop)",
+    "tags": "window",
+    "assetPointer": "src/assets/word-photos/window-remaining.webp.asset.json"
+  },
+  "radio": {
+    "src": "/photos/radio.webp",
+    "source": "User-uploaded image-32.png (reviewed native-resolution crop)",
+    "tags": "radio",
+    "assetPointer": "src/assets/word-photos/radio-remaining.webp.asset.json"
+  },
+  "daddy": {
+    "src": "/photos/daddy.webp",
+    "source": "User-uploaded image-32.png (reviewed native-resolution crop)",
+    "tags": "daddy",
+    "assetPointer": "src/assets/word-photos/daddy-remaining.webp.asset.json"
+  },
+  "meadow": {
+    "src": "/photos/meadow.webp",
+    "source": "User-uploaded image-32.png (reviewed native-resolution crop)",
+    "tags": "meadow",
+    "assetPointer": "src/assets/word-photos/meadow-remaining.webp.asset.json"
+  },
+  "finger": {
+    "src": "/photos/finger.webp",
+    "source": "User-uploaded image-33.png (reviewed native-resolution crop)",
+    "tags": "finger",
+    "assetPointer": "src/assets/word-photos/finger-remaining.webp.asset.json"
+  },
+  "eagle": {
+    "src": "/photos/eagle.webp",
+    "source": "User-uploaded image-33.png (reviewed native-resolution crop)",
+    "tags": "eagle",
+    "assetPointer": "src/assets/word-photos/eagle-remaining.webp.asset.json"
+  },
+  "juggle": {
+    "src": "/photos/juggle.webp",
+    "source": "User-uploaded image-33.png (reviewed native-resolution crop)",
+    "tags": "juggle",
+    "assetPointer": "src/assets/word-photos/juggle-remaining.webp.asset.json"
+  },
+  "giggle": {
+    "src": "/photos/giggle.webp",
+    "source": "User-uploaded image-33.png (reviewed native-resolution crop)",
+    "tags": "giggle",
+    "assetPointer": "src/assets/word-photos/giggle-remaining.webp.asset.json"
+  },
+  "bug": {
+    "src": "/photos/bug.webp",
+    "source": "User-uploaded image-33.png (reviewed native-resolution crop)",
+    "tags": "bug",
+    "assetPointer": "src/assets/word-photos/bug-remaining.webp.asset.json"
+  },
+  "rug": {
+    "src": "/photos/rug.webp",
+    "source": "User-uploaded image-33.png (reviewed native-resolution crop)",
+    "tags": "rug",
+    "assetPointer": "src/assets/word-photos/rug-remaining.webp.asset.json"
+  },
+  "egg": {
+    "src": "/photos/egg.webp",
+    "source": "User-uploaded image-33.png (reviewed native-resolution crop)",
+    "tags": "egg",
+    "assetPointer": "src/assets/word-photos/egg-remaining.webp.asset.json"
+  },
+  "flag": {
+    "src": "/photos/flag.webp",
+    "source": "User-uploaded image-33.png (reviewed native-resolution crop)",
+    "tags": "flag",
+    "assetPointer": "src/assets/word-photos/flag-remaining.webp.asset.json"
+  },
+  "gorilla": {
+    "src": "/photos/gorilla.webp",
+    "source": "User-uploaded image-35.png (reviewed native-resolution crop)",
+    "tags": "gorilla",
+    "assetPointer": "src/assets/word-photos/gorilla-remaining.webp.asset.json"
+  },
+  "goat": {
+    "src": "/photos/goat.webp",
+    "source": "User-uploaded image-35.png (reviewed native-resolution crop)",
+    "tags": "goat",
+    "assetPointer": "src/assets/word-photos/goat-remaining.webp.asset.json"
+  },
+  "girl": {
+    "src": "/photos/girl.webp",
+    "source": "User-uploaded image-35.png (reviewed native-resolution crop)",
+    "tags": "girl",
+    "assetPointer": "src/assets/word-photos/girl-remaining.webp.asset.json"
+  },
+  "ghost": {
+    "src": "/photos/ghost.webp",
+    "source": "User-uploaded image-35.png (reviewed native-resolution crop)",
+    "tags": "ghost",
+    "assetPointer": "src/assets/word-photos/ghost-remaining.webp.asset.json"
+  },
+  "gold": {
+    "src": "/photos/gold.webp",
+    "source": "User-uploaded image-35.png (reviewed native-resolution crop)",
+    "tags": "gold",
+    "assetPointer": "src/assets/word-photos/gold-remaining.webp.asset.json"
+  },
+  "dragon": {
+    "src": "/photos/dragon.webp",
+    "source": "User-uploaded image-35.png (reviewed native-resolution crop)",
+    "tags": "dragon",
+    "assetPointer": "src/assets/word-photos/dragon-remaining.webp.asset.json"
+  },
+  "sugar": {
+    "src": "/photos/sugar.webp",
+    "source": "User-uploaded image-35.png (reviewed native-resolution crop)",
+    "tags": "sugar",
+    "assetPointer": "src/assets/word-photos/sugar-remaining.webp.asset.json"
+  },
+  "foggy": {
+    "src": "/photos/foggy.webp",
+    "source": "User-uploaded image-35.png (reviewed native-resolution crop)",
+    "tags": "foggy",
+    "assetPointer": "src/assets/word-photos/foggy-remaining.webp.asset.json"
+  },
+  "horse": {
+    "src": "/photos/horse.webp",
+    "source": "User-uploaded image-36.png (reviewed native-resolution crop)",
+    "tags": "horse",
+    "assetPointer": "src/assets/word-photos/horse-remaining.webp.asset.json"
+  },
+  "heart": {
+    "src": "/photos/heart.webp",
+    "source": "User-uploaded image-36.png (reviewed native-resolution crop)",
+    "tags": "heart",
+    "assetPointer": "src/assets/word-photos/heart-remaining.webp.asset.json"
+  },
+  "beehive": {
+    "src": "/photos/beehive.webp",
+    "source": "User-uploaded image-36.png (reviewed native-resolution crop)",
+    "tags": "beehive",
+    "assetPointer": "src/assets/word-photos/beehive-remaining.webp.asset.json"
+  },
+  "seahorse": {
+    "src": "/photos/seahorse.webp",
+    "source": "User-uploaded image-36.png (reviewed native-resolution crop)",
+    "tags": "seahorse",
+    "assetPointer": "src/assets/word-photos/seahorse-remaining.webp.asset.json"
+  },
+  "doghouse": {
+    "src": "/photos/doghouse.webp",
+    "source": "User-uploaded image-36.png (reviewed native-resolution crop)",
+    "tags": "doghouse",
+    "assetPointer": "src/assets/word-photos/doghouse-remaining.webp.asset.json"
+  },
+  "treehouse": {
+    "src": "/photos/treehouse.webp",
+    "source": "User-uploaded image-36.png (reviewed native-resolution crop)",
+    "tags": "treehouse",
+    "assetPointer": "src/assets/word-photos/treehouse-remaining.webp.asset.json"
+  },
+  "lighthouse": {
+    "src": "/photos/lighthouse.webp",
+    "source": "User-uploaded image-36.png (reviewed native-resolution crop)",
+    "tags": "lighthouse",
+    "assetPointer": "src/assets/word-photos/lighthouse-remaining.webp.asset.json"
+  },
+  "firehouse": {
+    "src": "/photos/firehouse.webp",
+    "source": "User-uploaded image-36.png (reviewed native-resolution crop)",
+    "tags": "firehouse",
+    "assetPointer": "src/assets/word-photos/firehouse-remaining.webp.asset.json"
+  },
+  "grasshopper": {
+    "src": "/photos/grasshopper.webp",
+    "source": "User-uploaded image-36.png (reviewed native-resolution crop)",
+    "tags": "grasshopper",
+    "assetPointer": "src/assets/word-photos/grasshopper-remaining.webp.asset.json"
+  },
+  "farmhouse": {
+    "src": "/photos/farmhouse.webp",
+    "source": "User-uploaded image-36.png (reviewed native-resolution crop)",
+    "tags": "farmhouse",
+    "assetPointer": "src/assets/word-photos/farmhouse-remaining.webp.asset.json"
+  },
+  "uphill": {
+    "src": "/photos/uphill.webp",
+    "source": "User-uploaded image-36.png (reviewed native-resolution crop)",
+    "tags": "uphill",
+    "assetPointer": "src/assets/word-photos/uphill-remaining.webp.asset.json"
+  },
+  "behave": {
+    "src": "/photos/behave.webp",
+    "source": "User-uploaded image-36.png (reviewed native-resolution crop)",
+    "tags": "behave",
+    "assetPointer": "src/assets/word-photos/behave-remaining.webp.asset.json"
+  },
+  "whale": {
+    "src": "/photos/whale.webp",
+    "source": "User-uploaded image-37.png (reviewed native-resolution crop)",
+    "tags": "whale",
+    "assetPointer": "src/assets/word-photos/whale-remaining.webp.asset.json"
+  },
+  "watermelon": {
+    "src": "/photos/watermelon.webp",
+    "source": "User-uploaded image-37.png (reviewed native-resolution crop)",
+    "tags": "watermelon",
+    "assetPointer": "src/assets/word-photos/watermelon-remaining.webp.asset.json"
+  },
+  "wizard": {
+    "src": "/photos/wizard.webp",
+    "source": "User-uploaded image-37.png (reviewed native-resolution crop)",
+    "tags": "wizard",
+    "assetPointer": "src/assets/word-photos/wizard-remaining.webp.asset.json"
+  },
+  "tower": {
+    "src": "/photos/tower.webp",
+    "source": "User-uploaded image-37.png (reviewed native-resolution crop)",
+    "tags": "tower",
+    "assetPointer": "src/assets/word-photos/tower-remaining.webp.asset.json"
+  },
+  "power": {
+    "src": "/photos/power.webp",
+    "source": "User-uploaded image-37.png (reviewed native-resolution crop)",
+    "tags": "power",
+    "assetPointer": "src/assets/word-photos/power-remaining.webp.asset.json"
+  },
+  "towel": {
+    "src": "/photos/towel.webp",
+    "source": "User-uploaded image-37.png (reviewed native-resolution crop)",
+    "tags": "towel",
+    "assetPointer": "src/assets/word-photos/towel-remaining.webp.asset.json"
+  },
+  "sidewalk": {
+    "src": "/photos/sidewalk.webp",
+    "source": "User-uploaded image-38.png (reviewed native-resolution crop)",
+    "tags": "sidewalk",
+    "assetPointer": "src/assets/word-photos/sidewalk-remaining.webp.asset.json"
+  },
+  "sawing": {
+    "src": "/photos/sawing.webp",
+    "source": "User-uploaded image-38.png (reviewed native-resolution crop)",
+    "tags": "sawing",
+    "assetPointer": "src/assets/word-photos/sawing-remaining.webp.asset.json"
+  },
+  "reward": {
+    "src": "/photos/reward.webp",
+    "source": "User-uploaded image-38.png (reviewed native-resolution crop)",
+    "tags": "reward",
+    "assetPointer": "src/assets/word-photos/reward-remaining.webp.asset.json"
+  },
+  "coward": {
+    "src": "/photos/coward.webp",
+    "source": "User-uploaded image-38.png (reviewed native-resolution crop)",
+    "tags": "coward",
+    "assetPointer": "src/assets/word-photos/coward-remaining.webp.asset.json"
+  },
+  "snow": {
+    "src": "/photos/snow.webp",
+    "source": "User-uploaded image-38.png (reviewed native-resolution crop)",
+    "tags": "snow",
+    "assetPointer": "src/assets/word-photos/snow-remaining.webp.asset.json"
+  },
+  "arrow": {
+    "src": "/photos/arrow.webp",
+    "source": "User-uploaded image-38.png (reviewed native-resolution crop)",
+    "tags": "arrow",
+    "assetPointer": "src/assets/word-photos/arrow-remaining.webp.asset.json"
+  },
+  "scarecrow": {
+    "src": "/photos/scarecrow.webp",
+    "source": "User-uploaded image-38.png (reviewed native-resolution crop)",
+    "tags": "scarecrow",
+    "assetPointer": "src/assets/word-photos/scarecrow-remaining.webp.asset.json"
+  },
+  "shiver": {
+    "src": "/photos/shiver.webp",
+    "source": "User-uploaded image-39.png (reviewed native-resolution crop)",
+    "tags": "shiver",
+    "assetPointer": "src/assets/word-photos/shiver-remaining.webp.asset.json"
+  },
+  "cover": {
+    "src": "/photos/cover.webp",
+    "source": "User-uploaded image-39.png (reviewed native-resolution crop)",
+    "tags": "cover",
+    "assetPointer": "src/assets/word-photos/cover-remaining.webp.asset.json"
+  },
+  "oven": {
+    "src": "/photos/oven.webp",
+    "source": "User-uploaded image-39.png (reviewed native-resolution crop)",
+    "tags": "oven",
+    "assetPointer": "src/assets/word-photos/oven-remaining.webp.asset.json"
+  },
+  "seven": {
+    "src": "/photos/seven.webp",
+    "source": "User-uploaded image-39.png (reviewed native-resolution crop)",
+    "tags": "seven",
+    "assetPointer": "src/assets/word-photos/seven-remaining.webp.asset.json"
+  },
+  "never": {
+    "src": "/photos/never.webp",
+    "source": "User-uploaded image-39.png (reviewed native-resolution crop)",
+    "tags": "never",
+    "assetPointer": "src/assets/word-photos/never-remaining.webp.asset.json"
+  },
+  "over": {
+    "src": "/photos/over.webp",
+    "source": "User-uploaded image-39.png (reviewed native-resolution crop)",
+    "tags": "over",
+    "assetPointer": "src/assets/word-photos/over-remaining.webp.asset.json"
+  },
+  "five": {
+    "src": "/photos/five.webp",
+    "source": "User-uploaded image-39.png (reviewed native-resolution crop)",
+    "tags": "five",
+    "assetPointer": "src/assets/word-photos/five-remaining.webp.asset.json"
+  },
+  "wave": {
+    "src": "/photos/wave.webp",
+    "source": "User-uploaded image-39.png (reviewed native-resolution crop)",
+    "tags": "wave",
+    "assetPointer": "src/assets/word-photos/wave-remaining.webp.asset.json"
+  },
+  "dove": {
+    "src": "/photos/dove.webp",
+    "source": "User-uploaded image-39.png (reviewed native-resolution crop)",
+    "tags": "dove",
+    "assetPointer": "src/assets/word-photos/dove-remaining.webp.asset.json"
+  },
+  "cave": {
+    "src": "/photos/cave.webp",
+    "source": "User-uploaded image-39.png (reviewed native-resolution crop)",
+    "tags": "cave",
+    "assetPointer": "src/assets/word-photos/cave-remaining.webp.asset.json"
+  },
+  "stove": {
+    "src": "/photos/stove.webp",
+    "source": "User-uploaded image-39.png (reviewed native-resolution crop)",
+    "tags": "stove",
+    "assetPointer": "src/assets/word-photos/stove-remaining.webp.asset.json"
+  },
+  "vase": {
+    "src": "/photos/vase.webp",
+    "source": "User-uploaded image-40.png (reviewed native-resolution crop)",
+    "tags": "vase",
+    "assetPointer": "src/assets/word-photos/vase-remaining.webp.asset.json"
+  },
+  "vest": {
+    "src": "/photos/vest.webp",
+    "source": "User-uploaded image-40.png (reviewed native-resolution crop)",
+    "tags": "vest",
+    "assetPointer": "src/assets/word-photos/vest-remaining.webp.asset.json"
+  },
+  "vegetables": {
+    "src": "/photos/vegetables.webp",
+    "source": "User-uploaded image-40.png (reviewed native-resolution crop)",
+    "tags": "vegetables",
+    "assetPointer": "src/assets/word-photos/vegetables-remaining.webp.asset.json"
+  },
+  "volcano": {
+    "src": "/photos/volcano.webp",
+    "source": "User-uploaded image-40.png (reviewed native-resolution crop)",
+    "tags": "volcano",
+    "assetPointer": "src/assets/word-photos/volcano-remaining.webp.asset.json"
+  },
+  "valentine": {
+    "src": "/photos/valentine.webp",
+    "source": "User-uploaded image-40.png (reviewed native-resolution crop)",
+    "tags": "valentine",
+    "assetPointer": "src/assets/word-photos/valentine-remaining.webp.asset.json"
+  },
+  "vacuum": {
+    "src": "/photos/vacuum.webp",
+    "source": "User-uploaded image-40.png (reviewed native-resolution crop)",
+    "tags": "vacuum",
+    "assetPointer": "src/assets/word-photos/vacuum-remaining.webp.asset.json"
+  },
+  "vine": {
+    "src": "/photos/vine.webp",
+    "source": "User-uploaded image-40.png (reviewed native-resolution crop)",
+    "tags": "vine",
+    "assetPointer": "src/assets/word-photos/vine-remaining.webp.asset.json"
+  },
+  "vet": {
+    "src": "/photos/vet.webp",
+    "source": "User-uploaded image-40.png (reviewed native-resolution crop)",
+    "tags": "vet",
+    "assetPointer": "src/assets/word-photos/vet-remaining.webp.asset.json"
+  },
+  "river": {
+    "src": "/photos/river.webp",
+    "source": "User-uploaded image-40.png (reviewed native-resolution crop)",
+    "tags": "river",
+    "assetPointer": "src/assets/word-photos/river-remaining.webp.asset.json"
+  },
+  "beaver": {
+    "src": "/photos/beaver.webp",
+    "source": "User-uploaded image-40.png (reviewed native-resolution crop)",
+    "tags": "beaver",
+    "assetPointer": "src/assets/word-photos/beaver-remaining.webp.asset.json"
+  },
+  "zoo": {
+    "src": "/photos/zoo.webp",
+    "source": "User-uploaded image-41.png (reviewed native-resolution crop)",
+    "tags": "zoo",
+    "assetPointer": "src/assets/word-photos/zoo-remaining.webp.asset.json"
+  },
+  "zero": {
+    "src": "/photos/zero.webp",
+    "source": "User-uploaded image-41.png (reviewed native-resolution crop)",
+    "tags": "zero",
+    "assetPointer": "src/assets/word-photos/zero-remaining.webp.asset.json"
+  },
+  "zigzag": {
+    "src": "/photos/zigzag.webp",
+    "source": "User-uploaded image-41.png (reviewed native-resolution crop)",
+    "tags": "zigzag",
+    "assetPointer": "src/assets/word-photos/zigzag-remaining.webp.asset.json"
+  },
+  "zombie": {
+    "src": "/photos/zombie.webp",
+    "source": "User-uploaded image-41.png (reviewed native-resolution crop)",
+    "tags": "zombie",
+    "assetPointer": "src/assets/word-photos/zombie-remaining.webp.asset.json"
+  },
+  "zone": {
+    "src": "/photos/zone.webp",
+    "source": "User-uploaded image-41.png (reviewed native-resolution crop)",
+    "tags": "zone",
+    "assetPointer": "src/assets/word-photos/zone-remaining.webp.asset.json"
+  },
+  "zap": {
+    "src": "/photos/zap.webp",
+    "source": "User-uploaded image-41.png (reviewed native-resolution crop)",
+    "tags": "zap",
+    "assetPointer": "src/assets/word-photos/zap-remaining.webp.asset.json"
+  },
+  "frozen": {
+    "src": "/photos/frozen.webp",
+    "source": "User-uploaded image-41.png (reviewed native-resolution crop)",
+    "tags": "frozen",
+    "assetPointer": "src/assets/word-photos/frozen-remaining.webp.asset.json"
+  },
+  "buzzing": {
+    "src": "/photos/buzzing.webp",
+    "source": "User-uploaded image-41.png (reviewed native-resolution crop)",
+    "tags": "buzzing",
+    "assetPointer": "src/assets/word-photos/buzzing-remaining.webp.asset.json"
+  },
+  "amazing": {
+    "src": "/photos/amazing.webp",
+    "source": "User-uploaded image-41.png (reviewed native-resolution crop)",
+    "tags": "amazing",
+    "assetPointer": "src/assets/word-photos/amazing-remaining.webp.asset.json"
+  },
+  "puzzle": {
+    "src": "/photos/puzzle.webp",
+    "source": "User-uploaded image-41.png (reviewed native-resolution crop)",
+    "tags": "puzzle",
+    "assetPointer": "src/assets/word-photos/puzzle-remaining.webp.asset.json"
+  },
+  "lazy": {
+    "src": "/photos/lazy.webp",
+    "source": "User-uploaded image-42.png (reviewed native-resolution crop)",
+    "tags": "lazy",
+    "assetPointer": "src/assets/word-photos/lazy-remaining.webp.asset.json"
+  },
+  "dizzy": {
+    "src": "/photos/dizzy.webp",
+    "source": "User-uploaded image-42.png (reviewed native-resolution crop)",
+    "tags": "dizzy",
+    "assetPointer": "src/assets/word-photos/dizzy-remaining.webp.asset.json"
+  },
+  "fuzzy": {
+    "src": "/photos/fuzzy.webp",
+    "source": "User-uploaded image-42.png (reviewed native-resolution crop)",
+    "tags": "fuzzy",
+    "assetPointer": "src/assets/word-photos/fuzzy-remaining.webp.asset.json"
+  },
+  "breeze": {
+    "src": "/photos/breeze.webp",
+    "source": "User-uploaded image-42.png (reviewed native-resolution crop)",
+    "tags": "breeze",
+    "assetPointer": "src/assets/word-photos/breeze-remaining.webp.asset.json"
+  },
+  "sneeze": {
+    "src": "/photos/sneeze.webp",
+    "source": "User-uploaded image-42.png (reviewed native-resolution crop)",
+    "tags": "sneeze",
+    "assetPointer": "src/assets/word-photos/sneeze-remaining.webp.asset.json"
+  },
+  "freeze": {
+    "src": "/photos/freeze.webp",
+    "source": "User-uploaded image-42.png (reviewed native-resolution crop)",
+    "tags": "freeze",
+    "assetPointer": "src/assets/word-photos/freeze-remaining.webp.asset.json"
+  },
+  "prize": {
+    "src": "/photos/prize.webp",
+    "source": "User-uploaded image-42.png (reviewed native-resolution crop)",
+    "tags": "prize",
+    "assetPointer": "src/assets/word-photos/prize-remaining.webp.asset.json"
+  },
+  "maze": {
+    "src": "/photos/maze.webp",
+    "source": "User-uploaded image-42.png (reviewed native-resolution crop)",
+    "tags": "maze",
+    "assetPointer": "src/assets/word-photos/maze-remaining.webp.asset.json"
+  },
+  "hose": {
+    "src": "/photos/hose.webp",
+    "source": "User-uploaded image-42.png (reviewed native-resolution crop)",
+    "tags": "hose",
+    "assetPointer": "src/assets/word-photos/hose-remaining.webp.asset.json"
+  },
+  "toes": {
+    "src": "/photos/toes.webp",
+    "source": "User-uploaded image-42.png (reviewed native-resolution crop)",
+    "tags": "toes",
+    "assetPointer": "src/assets/word-photos/toes-remaining.webp.asset.json"
+  },
+  "cabbage": {
+    "src": "/photos/cabbage.webp",
+    "source": "User-uploaded image-43.png (reviewed native-resolution crop)",
+    "tags": "cabbage",
+    "assetPointer": "src/assets/word-photos/cabbage-remaining.webp.asset.json"
+  },
+  "nobody": {
+    "src": "/photos/nobody.webp",
+    "source": "User-uploaded image-43.png (reviewed native-resolution crop)",
+    "tags": "nobody",
+    "assetPointer": "src/assets/word-photos/nobody-remaining.webp.asset.json"
   }
 }

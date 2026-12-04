@@ -47,11 +47,25 @@ describe("offline photo packaging", () => {
     const indexed: Record<string, { src: string; source: string }> = photos;
     expect(indexed.bat.source).toContain("t_pic.png");
     expect(indexed.bus.source).toContain("image-24.png");
-    expect(indexed.cabbage).toBeUndefined();
-    expect(indexed.nobody).toBeUndefined();
+    expect(indexed.cabbage.source).toContain("image-43.png");
+    expect(indexed.nobody.source).toContain("image-43.png");
     expect(indexed.cob.source).toContain("pixabay.com");
     expect(indexed.crab.src).toBe("/photos/crab.webp");
     expect(indexed.crab.source).toContain("b2/crab.png");
+  });
+
+  it("loads all remaining supplied sound pictures and bonus pictures locally", async () => {
+    const review = JSON.parse(readFileSync("public/photos/upload-review.json", "utf8"));
+    const approved = review.remainingSoundBatch.approved as Record<string, { src: string; size: number[]; crop: number[] }>;
+    expect(Object.keys(approved)).toHaveLength(101);
+    for (const [word, entry] of Object.entries(approved)) {
+      expect(await fetchWordPhoto(word), word).toBe(`/photos/${word}.webp`);
+      expect(entry.size[0]).toBe(entry.crop[2] - entry.crop[0]);
+      expect(entry.size[1]).toBe(entry.crop[3] - entry.crop[1]);
+    }
+    for (const word of ["Dog", "Gorilla", "Horse", "Whale", "Vase", "Zoo", "Cabbage", "Nobody"]) {
+      expect(await fetchWordPhoto(word)).toBe(`/photos/${word.toLowerCase()}.webp`);
+    }
   });
 
   it("uses Baker as the medial k target with matching practice prompts", () => {

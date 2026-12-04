@@ -1,7 +1,7 @@
 # Current refinements
 
-- [ ] Integrate all supplied clear word pictures with audited label-free crops, preserve card geometry, and verify offline cards.
-- [ ] Ask for replacement sheets wherever source detail or word matching is uncertain; do not silently use blurry or misleading crops.
+- [x] Integrate the remaining 101 supplied d/g/h/w/v/z and Cabbage/Nobody pictures with audited native-resolution, label-free crops; preserve card geometry and verify local cards.
+- [ ] Await replacements/clarification for earlier held Mummy, Ummy, Affair, Panama, On and Nanny pictures; the requested remaining six sound sheets are now integrated.
 
 - [x] Match the phone-only cover to the supplied grouped-row reference; checked at 393×678 and 360×640 without scrolling, with sound navigation working. Approved iPad/desktop cover geometry preserved.
 - [x] Show the opening title and research tagline clearly before the quick animation ends; confirmed both beside the small rainbow at 3.1 seconds.
@@ -24,6 +24,6 @@
 - [ ] Publish so rainbow opening reaches other devices
 
 - [x] Bundle 86 visually screened white-background photos, use large uncropped images, preserve card geometry, verify local pie without online photo service, and include source/review records; no upgrade recommended.
-- [ ] Complete the every-word offline photo pack: 516 of the previously audited 659 targets remain without local photographs; waiting for matching images and therapist selection, with no arbitrary substitutes.
+- [ ] Complete remaining uncovered shape/concept targets: pending suitable images or therapist clarification for Mummy (mother), Ummy, Affair, Panama, On and Nanny; do not substitute arbitrary images.
 - [x] Configure native apps to start from their bundled web files rather than a remote website; verify every existing manifest photo is a valid local file.
 - [x] Integrate 57 uploaded p and b photos for 60 targets; verify all 30 core p words locally, inspect Pig/Apple/Ball cards, decode all additions offline, preserve cards, and exclude four mislabeled uploads.
