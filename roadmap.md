@@ -1,5 +1,8 @@
 # Current refinements
 
+- [ ] Integrate all supplied clear word pictures with audited label-free crops, preserve card geometry, and verify offline cards.
+- [ ] Ask for replacement sheets wherever source detail or word matching is uncertain; do not silently use blurry or misleading crops.
+
 - [x] Match the phone-only cover to the supplied grouped-row reference; checked at 393×678 and 360×640 without scrolling, with sound navigation working. Approved iPad/desktop cover geometry preserved.
 - [x] Show the opening title and research tagline clearly before the quick animation ends; confirmed both beside the small rainbow at 3.1 seconds.
 

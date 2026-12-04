@@ -43,13 +43,28 @@ describe("offline photo packaging", () => {
     expect(await fetchWordPhoto("boo-boo")).toBe("/photos/boo-boo.webp");
   });
 
-  it("does not link the four mislabeled uploads to their incorrect words", () => {
+  it("uses verified replacements instead of the mislabeled b uploads", () => {
     const indexed: Record<string, { src: string; source: string }> = photos;
-    expect(indexed.bat).toBeUndefined();
-    expect(indexed.bus).toBeUndefined();
+    expect(indexed.bat.source).toContain("t_pic.png");
+    expect(indexed.bus.source).toContain("image-24.png");
     expect(indexed.cabbage).toBeUndefined();
+    expect(indexed.nobody).toBeUndefined();
     expect(indexed.cob.source).toContain("pixabay.com");
     expect(indexed.crab.src).toBe("/photos/crab.webp");
     expect(indexed.crab.source).toContain("b2/crab.png");
+  });
+
+  it("uses Baker as the medial k target with matching practice prompts", () => {
+    const k = soundsData.find((sound) => sound.id === "k");
+    expect(k?.words.medial.find(({ word }) => word === "Baker")).toMatchObject({
+      phrase: "Bread baker", sentence: "The baker bakes bread.",
+    });
+    expect(k?.words.medial.some(({ word }) => word === "Backer")).toBe(false);
+  });
+
+  it("loads newly supplied pictures locally across the app", async () => {
+    for (const word of ["Baker", "Bat", "Bus", "Rabbit", "Bow", "Arm", "Candle", "Yak", "Lamp", "Fox", "Jewel", "Teacher", "Thumb", "Shark"]) {
+      expect(await fetchWordPhoto(word), word).toBe(`/photos/${word.toLowerCase()}.webp`);
+    }
   });
 });

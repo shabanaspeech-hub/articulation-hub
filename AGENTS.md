@@ -12,3 +12,4 @@
 - Keep the syllable-shape word inventory in syllableInventory (classified by spoken structure, not spelling) and show it via the Motor 'shapes' level, so it stays independent of per-sound levels and audio.
 - WordPicture/wordPhotos prefer the bundled localWordPhotos manifest and precached public/photos WebP files, retaining Pixabay lookups only for missing targets; render uncropped subjects and no emoji substitutes so offline photos remain stable and missing images are explicit.
 - Uploaded word-photo asset pointers record provenance; retain explicit public/photos copies for offline packaging and audit actual subjects in upload-review before linking filenames, so mislabeled uploads cannot silently replace correct photos.
+- Record collage crop bounds and native pixel dimensions in the photo review manifest; trim labels and margins without upscaling, and hold ambiguous subjects or undersized sources for owner review to avoid misleading or softened practice pictures.

@@ -399,7 +399,7 @@ const unsortedSoundsData: SoundData[] = [
         { word: 'Picnic', image: '🧺', phrase: 'Fun picnic', sentence: 'We had a picnic.' },
         { word: 'Locker', image: '🔒', phrase: 'School locker', sentence: 'Open your locker.' },
         { word: 'Sticker', image: '⭐', phrase: 'Gold sticker', sentence: 'I got a sticker.' },
-        { word: 'Backer', image: '🏈', phrase: 'Quarter backer', sentence: 'The backer runs fast.' },
+        { word: 'Baker', image: '👨‍🍳', phrase: 'Bread baker', sentence: 'The baker bakes bread.' },
         { word: 'Cookie', image: '🍪', phrase: 'Yummy cookie', sentence: 'I baked a cookie.' },
       ],
       final: [
