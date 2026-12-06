@@ -1,5 +1,7 @@
 # Current refinements
 
+- [ ] Create one studio-store product page showing both plans (₹1,000 monthly and ₹15,000 yearly); connect checkout and automatic key delivery after the store platform/details are confirmed.
+
 - [x] Integrate the remaining 101 supplied d/g/h/w/v/z and Cabbage/Nobody pictures with audited native-resolution, label-free crops; preserve card geometry and verify local cards.
 - [ ] Await replacements/clarification for earlier held Mummy, Ummy, Affair, Panama, On and Nanny pictures; the requested remaining six sound sheets are now integrated.
 
