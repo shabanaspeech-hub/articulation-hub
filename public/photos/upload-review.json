@@ -1135,18 +1135,18 @@
       "tent": {
         "upload": "t_pic.png",
         "crop": [
-          443,
-          640,
-          654,
-          789
+          438,
+          642,
+          676,
+          793
         ],
         "size": [
-          211,
-          132
+          238,
+          151
         ],
-        "pixels": 27852,
+        "pixels": 35938,
         "src": "/photos/tent.webp",
-        "assetPointer": "src/assets/word-photos/tent.webp.asset.json"
+        "assetPointer": "src/assets/word-photos/tent-recrop.webp.asset.json"
       },
       "tiger": {
         "upload": "t_pic.png",
@@ -1343,18 +1343,18 @@
       "car": {
         "upload": "k_pic.png",
         "crop": [
-          662,
+          630,
           0,
-          874,
-          203
+          880,
+          208
         ],
         "size": [
-          212,
-          131
+          250,
+          208
         ],
-        "pixels": 27772,
+        "pixels": 52000,
         "src": "/photos/car.webp",
-        "assetPointer": "src/assets/word-photos/car.webp.asset.json"
+        "assetPointer": "src/assets/word-photos/car-recrop.webp.asset.json"
       },
       "chicken": {
         "upload": "k_pic.png",
@@ -3085,20 +3085,20 @@
         "assetPointer": "src/assets/word-photos/half.webp.asset.json"
       },
       "shelf": {
-        "upload": "image-22.png",
+        "upload": "image-30.png",
         "crop": [
           1325,
-          141,
-          1528,
-          333
+          140,
+          1527,
+          325
         ],
         "size": [
-          203,
-          188
+          202,
+          185
         ],
-        "pixels": 29382,
+        "pixels": 37370,
         "src": "/photos/shelf.webp",
-        "assetPointer": "src/assets/word-photos/shelf.webp.asset.json"
+        "assetPointer": "src/assets/word-photos/shelf-recrop.webp.asset.json"
       },
       "calf": {
         "upload": "image-22.png",
@@ -3519,18 +3519,18 @@
       "cheetah": {
         "upload": "image-28.png",
         "crop": [
-          1200,
-          153,
+          1188,
+          150,
           1360,
-          328
+          326
         ],
         "size": [
-          160,
-          147
+          172,
+          176
         ],
-        "pixels": 23520,
+        "pixels": 30272,
         "src": "/photos/cheetah.webp",
-        "assetPointer": "src/assets/word-photos/cheetah.webp.asset.json"
+        "assetPointer": "src/assets/word-photos/cheetah-recrop.webp.asset.json"
       },
       "chalk": {
         "upload": "image-28.png",
@@ -3967,18 +3967,18 @@
       "sunshine": {
         "upload": "image-30.png",
         "crop": [
-          744,
-          447,
-          863,
-          625
+          740,
+          455,
+          870,
+          619
         ],
         "size": [
-          119,
-          147
+          130,
+          164
         ],
-        "pixels": 17612,
+        "pixels": 21320,
         "src": "/photos/sunshine.webp",
-        "assetPointer": "src/assets/word-photos/sunshine.webp.asset.json"
+        "assetPointer": "src/assets/word-photos/sunshine-recrop.webp.asset.json"
       },
       "fashion": {
         "upload": "image-30.png",
@@ -4031,18 +4031,18 @@
       "dish": {
         "upload": "image-30.png",
         "crop": [
-          333,
-          747,
-          491,
-          929
+          329,
+          735,
+          496,
+          932
         ],
         "size": [
-          158,
-          129
+          167,
+          197
         ],
-        "pixels": 20224,
+        "pixels": 32899,
         "src": "/photos/dish.webp",
-        "assetPointer": "src/assets/word-photos/dish.webp.asset.json"
+        "assetPointer": "src/assets/word-photos/dish-recrop.webp.asset.json"
       },
       "trash": {
         "upload": "image-30.png",
@@ -5631,20 +5631,20 @@
         "assetPointer": "src/assets/word-photos/gorilla-remaining.webp.asset.json"
       },
       "goat": {
-        "upload": "image-35.png",
+        "upload": "image-44.png",
         "crop": [
-          402,
-          146,
-          758,
-          458
+          1470,
+          24,
+          1898,
+          488
         ],
         "size": [
-          356,
-          312
+          428,
+          464
         ],
-        "pixels": 111072,
+        "pixels": 198592,
         "src": "/photos/goat.webp",
-        "assetPointer": "src/assets/word-photos/goat-remaining.webp.asset.json"
+        "assetPointer": "src/assets/word-photos/goat-image44.webp.asset.json"
       },
       "girl": {
         "upload": "image-35.png",
@@ -6832,5 +6832,671 @@
       }
     },
     "notes": "User-supplied dedicated d/g/h/w/v/z sheets and Cabbage/Nobody. Labels removed, no upscaling. Abstract concepts use the owner-supplied visual representations."
+  },
+  "shapeImageBatch": {
+    "approved": {
+      "melon": {
+        "upload": "image-44.png",
+        "crop": [
+          20,
+          18,
+          470,
+          490
+        ],
+        "size": [
+          450,
+          472
+        ],
+        "pixels": 212400,
+        "src": "/photos/melon.webp",
+        "assetPointer": "src/assets/word-photos/melon-image44.webp.asset.json",
+        "source": "User-uploaded image-44.png (reviewed native-resolution crop)",
+        "tags": "melon"
+      },
+      "mud": {
+        "upload": "image-44.png",
+        "crop": [
+          508,
+          27,
+          943,
+          489
+        ],
+        "size": [
+          435,
+          462
+        ],
+        "pixels": 200970,
+        "src": "/photos/mud.webp",
+        "assetPointer": "src/assets/word-photos/mud-image44.webp.asset.json",
+        "source": "User-uploaded image-44.png (reviewed native-resolution crop)",
+        "tags": "mud"
+      },
+      "muffin": {
+        "upload": "image-44.png",
+        "crop": [
+          990,
+          28,
+          1414,
+          488
+        ],
+        "size": [
+          424,
+          460
+        ],
+        "pixels": 195040,
+        "src": "/photos/muffin.webp",
+        "assetPointer": "src/assets/word-photos/muffin-image44.webp.asset.json",
+        "source": "User-uploaded image-44.png (reviewed native-resolution crop)",
+        "tags": "muffin"
+      },
+      "goat": {
+        "upload": "image-44.png",
+        "crop": [
+          1470,
+          24,
+          1898,
+          488
+        ],
+        "size": [
+          428,
+          464
+        ],
+        "pixels": 198592,
+        "src": "/photos/goat.webp",
+        "assetPointer": "src/assets/word-photos/goat-image44.webp.asset.json",
+        "source": "User-uploaded image-44.png (reviewed native-resolution crop)",
+        "tags": "goat"
+      },
+      "go": {
+        "upload": "image-45.png",
+        "crop": [
+          30,
+          35,
+          354,
+          362
+        ],
+        "size": [
+          324,
+          327
+        ],
+        "pixels": 105948,
+        "src": "/photos/go.webp",
+        "assetPointer": "src/assets/word-photos/go-shape45.webp.asset.json",
+        "source": "User-uploaded image-45.png (reviewed native-resolution crop)",
+        "tags": "go"
+      },
+      "see": {
+        "upload": "image-45.png",
+        "crop": [
+          414,
+          35,
+          738,
+          362
+        ],
+        "size": [
+          324,
+          327
+        ],
+        "pixels": 105948,
+        "src": "/photos/see.webp",
+        "assetPointer": "src/assets/word-photos/see-shape45.webp.asset.json",
+        "source": "User-uploaded image-45.png (reviewed native-resolution crop)",
+        "tags": "see"
+      },
+      "day": {
+        "upload": "image-45.png",
+        "crop": [
+          798,
+          35,
+          1122,
+          362
+        ],
+        "size": [
+          324,
+          327
+        ],
+        "pixels": 105948,
+        "src": "/photos/day.webp",
+        "assetPointer": "src/assets/word-photos/day-shape45.webp.asset.json",
+        "source": "User-uploaded image-45.png (reviewed native-resolution crop)",
+        "tags": "day"
+      },
+      "up": {
+        "upload": "image-45.png",
+        "crop": [
+          1182,
+          35,
+          1506,
+          362
+        ],
+        "size": [
+          324,
+          327
+        ],
+        "pixels": 105948,
+        "src": "/photos/up.webp",
+        "assetPointer": "src/assets/word-photos/up-shape45.webp.asset.json",
+        "source": "User-uploaded image-45.png (reviewed native-resolution crop)",
+        "tags": "up"
+      },
+      "on": {
+        "upload": "image-45.png",
+        "crop": [
+          30,
+          540,
+          354,
+          870
+        ],
+        "size": [
+          324,
+          330
+        ],
+        "pixels": 106920,
+        "src": "/photos/on.webp",
+        "assetPointer": "src/assets/word-photos/on-shape45.webp.asset.json",
+        "source": "User-uploaded image-45.png (reviewed native-resolution crop)",
+        "tags": "on"
+      },
+      "off": {
+        "upload": "image-45.png",
+        "crop": [
+          414,
+          540,
+          738,
+          870
+        ],
+        "size": [
+          324,
+          330
+        ],
+        "pixels": 106920,
+        "src": "/photos/off.webp",
+        "assetPointer": "src/assets/word-photos/off-shape45.webp.asset.json",
+        "source": "User-uploaded image-45.png (reviewed native-resolution crop)",
+        "tags": "off"
+      },
+      "uh-oh": {
+        "upload": "image-45.png",
+        "crop": [
+          798,
+          540,
+          1122,
+          870
+        ],
+        "size": [
+          324,
+          330
+        ],
+        "pixels": 106920,
+        "src": "/photos/uh-oh.webp",
+        "assetPointer": "src/assets/word-photos/uh-oh-shape45.webp.asset.json",
+        "source": "User-uploaded image-45.png (reviewed native-resolution crop)",
+        "tags": "uh-oh"
+      },
+      "away": {
+        "upload": "image-45.png",
+        "crop": [
+          1182,
+          540,
+          1506,
+          870
+        ],
+        "size": [
+          324,
+          330
+        ],
+        "pixels": 106920,
+        "src": "/photos/away.webp",
+        "assetPointer": "src/assets/word-photos/away-shape45.webp.asset.json",
+        "source": "User-uploaded image-45.png (reviewed native-resolution crop)",
+        "tags": "away"
+      },
+      "want more": {
+        "upload": "image-46.png",
+        "crop": [
+          30,
+          35,
+          354,
+          362
+        ],
+        "size": [
+          324,
+          327
+        ],
+        "pixels": 105948,
+        "src": "/photos/want-more.webp",
+        "assetPointer": "src/assets/word-photos/want-more-shape46.webp.asset.json",
+        "source": "User-uploaded image-46.png (reviewed native-resolution crop)",
+        "tags": "want-more"
+      },
+      "my turn": {
+        "upload": "image-46.png",
+        "crop": [
+          414,
+          35,
+          738,
+          362
+        ],
+        "size": [
+          324,
+          327
+        ],
+        "pixels": 105948,
+        "src": "/photos/my-turn.webp",
+        "assetPointer": "src/assets/word-photos/my-turn-shape46.webp.asset.json",
+        "source": "User-uploaded image-46.png (reviewed native-resolution crop)",
+        "tags": "my-turn"
+      },
+      "open it": {
+        "upload": "image-46.png",
+        "crop": [
+          798,
+          35,
+          1122,
+          362
+        ],
+        "size": [
+          324,
+          327
+        ],
+        "pixels": 105948,
+        "src": "/photos/open-it.webp",
+        "assetPointer": "src/assets/word-photos/open-it-shape46.webp.asset.json",
+        "source": "User-uploaded image-46.png (reviewed native-resolution crop)",
+        "tags": "open-it"
+      },
+      "help me": {
+        "upload": "image-46.png",
+        "crop": [
+          1182,
+          35,
+          1506,
+          362
+        ],
+        "size": [
+          324,
+          327
+        ],
+        "pixels": 105948,
+        "src": "/photos/help-me.webp",
+        "assetPointer": "src/assets/word-photos/help-me-shape46.webp.asset.json",
+        "source": "User-uploaded image-46.png (reviewed native-resolution crop)",
+        "tags": "help-me"
+      },
+      "go out": {
+        "upload": "image-46.png",
+        "crop": [
+          30,
+          540,
+          482,
+          872
+        ],
+        "size": [
+          452,
+          332
+        ],
+        "pixels": 150064,
+        "src": "/photos/go-out.webp",
+        "assetPointer": "src/assets/word-photos/go-out-shape46.webp.asset.json",
+        "source": "User-uploaded image-46.png (reviewed native-resolution crop)",
+        "tags": "go-out"
+      },
+      "all done": {
+        "upload": "image-46.png",
+        "crop": [
+          542,
+          540,
+          994,
+          872
+        ],
+        "size": [
+          452,
+          332
+        ],
+        "pixels": 150064,
+        "src": "/photos/all-done.webp",
+        "assetPointer": "src/assets/word-photos/all-done-shape46.webp.asset.json",
+        "source": "User-uploaded image-46.png (reviewed native-resolution crop)",
+        "tags": "all-done"
+      },
+      "more please": {
+        "upload": "image-46.png",
+        "crop": [
+          1054,
+          540,
+          1506,
+          872
+        ],
+        "size": [
+          452,
+          332
+        ],
+        "pixels": 150064,
+        "src": "/photos/more-please.webp",
+        "assetPointer": "src/assets/word-photos/more-please-shape46.webp.asset.json",
+        "source": "User-uploaded image-46.png (reviewed native-resolution crop)",
+        "tags": "more-please"
+      }
+    },
+    "aliases": {
+      "ache": {
+        "aliasOf": "boo-boo",
+        "src": "/photos/boo-boo.webp",
+        "assetPointer": "src/assets/word-photos/boo-boo.webp.asset.json"
+      },
+      "hi": {
+        "aliasOf": "hand",
+        "src": "/photos/hand.webp",
+        "assetPointer": "src/assets/word-photos/hand-remaining.webp.asset.json"
+      },
+      "papa": {
+        "aliasOf": "daddy",
+        "src": "/photos/daddy.webp",
+        "assetPointer": "src/assets/word-photos/daddy-remaining.webp.asset.json"
+      },
+      "dada": {
+        "aliasOf": "daddy",
+        "src": "/photos/daddy.webp",
+        "assetPointer": "src/assets/word-photos/daddy-remaining.webp.asset.json"
+      },
+      "dad": {
+        "aliasOf": "daddy",
+        "src": "/photos/daddy.webp",
+        "assetPointer": "src/assets/word-photos/daddy-remaining.webp.asset.json"
+      },
+      "choo-choo": {
+        "aliasOf": "train",
+        "src": "/photos/train.webp",
+        "assetPointer": "src/assets/word-photos/train.webp.asset.json"
+      },
+      "nanny": {
+        "aliasOf": "goat",
+        "src": "/photos/goat.webp",
+        "assetPointer": "src/assets/word-photos/goat-image44.webp.asset.json"
+      },
+      "mummy": {
+        "aliasOf": "mommy",
+        "src": "/photos/mommy.webp",
+        "assetPointer": "src/assets/word-photos/mommy.webp.asset.json"
+      },
+      "pop": {
+        "aliasOf": "balloon",
+        "src": "/photos/balloon.webp",
+        "assetPointer": "src/assets/word-photos/balloon.webp.asset.json"
+      },
+      "peep": {
+        "aliasOf": "bird",
+        "src": "/photos/bird.webp",
+        "assetPointer": "src/assets/word-photos/bird.webp.asset.json"
+      },
+      "doggie": {
+        "aliasOf": "dog",
+        "src": "/photos/dog.webp",
+        "assetPointer": "src/assets/word-photos/dog-remaining.webp.asset.json"
+      },
+      "bunny hop": {
+        "aliasOf": "bunny",
+        "src": "/photos/bunny.webp",
+        "assetPointer": "src/assets/word-photos/bunny.webp.asset.json"
+      },
+      "happy cat": {
+        "aliasOf": "cat",
+        "src": "/photos/cat.webp",
+        "assetPointer": "src/assets/word-photos/cat.webp.asset.json"
+      },
+      "honey pot": {
+        "aliasOf": "honey",
+        "src": "/photos/honey.webp",
+        "assetPointer": "src/assets/word-photos/honey.webp.asset.json"
+      },
+      "kitty cat": {
+        "aliasOf": "cat",
+        "src": "/photos/cat.webp",
+        "assetPointer": "src/assets/word-photos/cat.webp.asset.json"
+      },
+      "teddy bed": {
+        "aliasOf": "teddy",
+        "src": "/photos/teddy.webp",
+        "assetPointer": "src/assets/word-photos/teddy.webp.asset.json"
+      },
+      "bye mama": {
+        "aliasOf": "mama",
+        "src": "/photos/mama.webp",
+        "assetPointer": "src/assets/word-photos/mama.webp.asset.json"
+      }
+    }
+  },
+  "photoCorrections": {
+    "shelf": {
+      "previous": {
+        "upload": "image-22.png",
+        "crop": [
+          1325,
+          141,
+          1528,
+          333
+        ],
+        "size": [
+          203,
+          188
+        ],
+        "src": "/photos/shelf.webp",
+        "assetPointer": "src/assets/word-photos/shelf.webp.asset.json"
+      },
+      "current": {
+        "upload": "image-30.png",
+        "crop": [
+          1325,
+          140,
+          1527,
+          325
+        ],
+        "size": [
+          202,
+          185
+        ],
+        "pixels": 37370,
+        "src": "/photos/shelf.webp",
+        "assetPointer": "src/assets/word-photos/shelf-recrop.webp.asset.json"
+      }
+    },
+    "car": {
+      "previous": {
+        "upload": "k_pic.png",
+        "crop": [
+          662,
+          0,
+          874,
+          203
+        ],
+        "size": [
+          212,
+          131
+        ],
+        "src": "/photos/car.webp",
+        "assetPointer": "src/assets/word-photos/car.webp.asset.json"
+      },
+      "current": {
+        "upload": "k_pic.png",
+        "crop": [
+          630,
+          0,
+          880,
+          208
+        ],
+        "size": [
+          250,
+          208
+        ],
+        "pixels": 52000,
+        "src": "/photos/car.webp",
+        "assetPointer": "src/assets/word-photos/car-recrop.webp.asset.json"
+      }
+    },
+    "dish": {
+      "previous": {
+        "upload": "image-30.png",
+        "crop": [
+          333,
+          747,
+          491,
+          929
+        ],
+        "size": [
+          158,
+          129
+        ],
+        "src": "/photos/dish.webp",
+        "assetPointer": "src/assets/word-photos/dish.webp.asset.json"
+      },
+      "current": {
+        "upload": "image-30.png",
+        "crop": [
+          329,
+          735,
+          496,
+          932
+        ],
+        "size": [
+          167,
+          197
+        ],
+        "pixels": 32899,
+        "src": "/photos/dish.webp",
+        "assetPointer": "src/assets/word-photos/dish-recrop.webp.asset.json"
+      }
+    },
+    "sunshine": {
+      "previous": {
+        "upload": "image-30.png",
+        "crop": [
+          744,
+          447,
+          863,
+          625
+        ],
+        "size": [
+          119,
+          147
+        ],
+        "src": "/photos/sunshine.webp",
+        "assetPointer": "src/assets/word-photos/sunshine.webp.asset.json"
+      },
+      "current": {
+        "upload": "image-30.png",
+        "crop": [
+          740,
+          455,
+          870,
+          619
+        ],
+        "size": [
+          130,
+          164
+        ],
+        "pixels": 21320,
+        "src": "/photos/sunshine.webp",
+        "assetPointer": "src/assets/word-photos/sunshine-recrop.webp.asset.json"
+      }
+    },
+    "cheetah": {
+      "previous": {
+        "upload": "image-28.png",
+        "crop": [
+          1200,
+          153,
+          1360,
+          328
+        ],
+        "size": [
+          160,
+          147
+        ],
+        "src": "/photos/cheetah.webp",
+        "assetPointer": "src/assets/word-photos/cheetah.webp.asset.json"
+      },
+      "current": {
+        "upload": "image-28.png",
+        "crop": [
+          1188,
+          150,
+          1360,
+          326
+        ],
+        "size": [
+          172,
+          176
+        ],
+        "pixels": 30272,
+        "src": "/photos/cheetah.webp",
+        "assetPointer": "src/assets/word-photos/cheetah-recrop.webp.asset.json"
+      }
+    },
+    "tent": {
+      "previous": {
+        "upload": "t_pic.png",
+        "crop": [
+          443,
+          640,
+          654,
+          789
+        ],
+        "size": [
+          211,
+          132
+        ],
+        "src": "/photos/tent.webp",
+        "assetPointer": "src/assets/word-photos/tent.webp.asset.json"
+      },
+      "current": {
+        "upload": "t_pic.png",
+        "crop": [
+          438,
+          642,
+          676,
+          793
+        ],
+        "size": [
+          238,
+          151
+        ],
+        "pixels": 35938,
+        "src": "/photos/tent.webp",
+        "assetPointer": "src/assets/word-photos/tent-recrop.webp.asset.json"
+      }
+    },
+    "goat": {
+      "previous": {
+        "upload": "image-35.png",
+        "crop": [
+          402,
+          146,
+          758,
+          458
+        ],
+        "size": [
+          356,
+          312
+        ],
+        "src": "/photos/goat.webp",
+        "assetPointer": "src/assets/word-photos/goat-remaining.webp.asset.json"
+      },
+      "current": {
+        "upload": "image-44.png",
+        "crop": [
+          1470,
+          24,
+          1898,
+          488
+        ],
+        "size": [
+          428,
+          464
+        ],
+        "pixels": 198592,
+        "src": "/photos/goat.webp",
+        "assetPointer": "src/assets/word-photos/goat-image44.webp.asset.json"
+      }
+    }
   }
 }

@@ -13,6 +13,10 @@ describe("syllable shape inventory", () => {
   it("has words for every shape", () => {
     for (const s of SHAPES) expect(SHAPE_WORDS.some((w) => w.shape === s.shape)).toBe(true);
   });
+  it("omits Achoo, Ahoy, and Ava from the practice inventory", () => {
+    const words = SHAPE_WORDS.map(({ word }) => word.toLowerCase());
+    for (const removed of ["achoo", "ahoy", "ava"]) expect(words).not.toContain(removed);
+  });
   it("separates reduplicated, same-consonant and variegated two-syllable words", () => {
     const shapeOf = (word: string) => SHAPE_WORDS.find((w) => w.word === word)?.shape;
     expect(shapeOf("mama")).toBe("C1V1C1V1");

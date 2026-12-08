@@ -490,7 +490,6 @@ const unsortedSoundsData: SoundData[] = [
         { word: 'Waffle', image: '🧇', phrase: 'Tasty waffle', sentence: 'I love waffles.' },
         { word: 'Office', image: '🏢', phrase: 'Big office', sentence: 'Dad works in an office.' },
         { word: 'Toffee', image: '🍬', phrase: 'Sweet toffee', sentence: 'I like toffee.' },
-        { word: 'Affair', image: '📋', phrase: 'Big affair', sentence: 'It was a big affair.' },
       ],
       final: [
         { word: 'Leaf', image: '🍃', phrase: 'Green leaf', sentence: 'The leaf fell down.' },
@@ -582,18 +581,7 @@ const unsortedSoundsData: SoundData[] = [
         { word: 'Uphill', image: '⛰️', phrase: 'Going uphill', sentence: 'We walked uphill.' },
         { word: 'Behave', image: '😇', phrase: 'Please behave', sentence: 'You must behave.' },
       ],
-      final: [
-        { word: 'Fish', image: '🐟', phrase: 'Golden fish', sentence: 'The fish swims.' },
-        { word: 'Brush', image: '🖌️', phrase: 'Paint brush', sentence: 'I use a brush.' },
-        { word: 'Trash', image: '🗑️', phrase: 'Empty trash', sentence: 'Take out the trash.' },
-        { word: 'Push', image: '👋', phrase: 'Gentle push', sentence: 'Push the button.' },
-        { word: 'Wash', image: '🧼', phrase: 'Wash hands', sentence: 'Wash your hands.' },
-        { word: 'Dish', image: '🍽️', phrase: 'Clean dish', sentence: 'Put the dish away.' },
-        { word: 'Crash', image: '💥', phrase: 'Big crash', sentence: 'I heard a crash.' },
-        { word: 'Rush', image: '🏃', phrase: 'In a rush', sentence: 'We are in a rush.' },
-        { word: 'Squash', image: '🎾', phrase: 'Play squash', sentence: 'I play squash.' },
-        { word: 'Leash', image: '🐕', phrase: 'Dog leash', sentence: 'Hold the leash.' },
-      ],
+      final: [],
     },
   },
   {

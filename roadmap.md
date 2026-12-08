@@ -3,7 +3,9 @@
 - [ ] Create one studio-store product page showing both plans (₹1,000 monthly and ₹15,000 yearly); connect checkout and automatic key delivery after the store platform/details are confirmed.
 
 - [x] Integrate the remaining 101 supplied d/g/h/w/v/z and Cabbage/Nobody pictures with audited native-resolution, label-free crops; preserve card geometry and verify local cards.
-- [ ] Await replacements/clarification for earlier held Mummy, Ummy, Affair, Panama, On and Nanny pictures; the requested remaining six sound sheets are now integrated.
+- [x] Link the supplied shape actions and phrases, share verified existing photos for compound targets, and remove Achoo, Ahoy, and Ava.
+- [x] Replace the mismatched Affair target with the supplied Muffin photo and limit /h/ practice to initial and medial positions.
+- [ ] Await accurate Elbow and Panama pictures; do not use guessed substitutes.
 
 - [x] Match the phone-only cover to the supplied grouped-row reference; checked at 393×678 and 360×640 without scrolling, with sound navigation working. Approved iPad/desktop cover geometry preserved.
 - [x] Show the opening title and research tagline clearly before the quick animation ends; confirmed both beside the small rainbow at 3.1 seconds.
@@ -26,6 +28,6 @@
 - [ ] Publish so rainbow opening reaches other devices
 
 - [x] Bundle 86 visually screened white-background photos, use large uncropped images, preserve card geometry, verify local pie without online photo service, and include source/review records; no upgrade recommended.
-- [ ] Complete remaining uncovered shape/concept targets: pending suitable images or therapist clarification for Mummy (mother), Ummy, Affair, Panama, On and Nanny; do not substitute arbitrary images.
+- [ ] Add therapist modeling videos when recordings and target mapping are supplied for owner review.
 - [x] Configure native apps to start from their bundled web files rather than a remote website; verify every existing manifest photo is a valid local file.
 - [x] Integrate 57 uploaded p and b photos for 60 targets; verify all 30 core p words locally, inspect Pig/Apple/Ball cards, decode all additions offline, preserve cards, and exclude four mislabeled uploads.

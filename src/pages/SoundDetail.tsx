@@ -1,4 +1,4 @@
-import { useState, useCallback, useMemo } from "react";
+import { useState, useCallback, useMemo, useEffect } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowLeft, Home } from "lucide-react";
@@ -36,6 +36,16 @@ const SoundDetail = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [direction, setDirection] = useState(1);
   const [showPathway, setShowPathway] = useState(false);
+
+  const availablePositions = useMemo(() => {
+    if (!sound) return [];
+    return (["initial", "medial", "final"] as Position[]).filter((p) => sound.words[p].length > 0);
+  }, [sound]);
+
+  useEffect(() => {
+    const fallbackPosition = availablePositions[0];
+    if (sound && !sound.words[position].length && fallbackPosition) setPosition(fallbackPosition);
+  }, [sound, position, availablePositions]);
 
   const isMotorMode = mode === "motor-speech";
   const isVowel = sound?.kind === "vowel";
@@ -177,8 +187,8 @@ const SoundDetail = () => {
               <span className="font-nunito font-bold text-primary/80 text-lg">{getIpa(sound.id)}</span>
             </div>
             {isWordLevel && (
-              <div className="grid grid-cols-3 gap-2 mb-3">
-                {(["initial", "medial", "final"] as Position[]).map((p) => (
+              <div className={`grid ${availablePositions.length === 2 ? "grid-cols-2" : "grid-cols-3"} gap-2 mb-3`}>
+                {availablePositions.map((p) => (
                   <button key={p} onClick={() => { handlePositionChange(p); setPhoneMenu(false); }}
                     className={`rounded-full py-2 font-fredoka font-semibold ${position === p ? "bg-primary text-primary-foreground" : "bg-primary/10 text-primary"}`}>{p}</button>
                 ))}
@@ -314,7 +324,7 @@ const SoundDetail = () => {
           <span className="font-nunito font-bold text-primary/80 text-sm sm:text-xl">{getIpa(sound.id)}</span>
         </div>
 
-        {isWordLevel && (["initial", "medial", "final"] as Position[]).map((p) => (
+        {isWordLevel && availablePositions.map((p) => (
           <button key={p} onClick={() => handlePositionChange(p)} className={pill(position === p)}>{p}</button>
         ))}
 

@@ -61,7 +61,7 @@ export const SHAPE_WORDS: ShapeWord[] = [
   ]),
   ...w("VCV", [
     ["uh-oh", "everyday", "😮"], ["okay", "everyday", "👌"], ["emu", "animals", "🐦"], ["away", "actions", "🏃"],
-    ["achoo", "body", "🤧"], ["oboe", "toys", "🎵"], ["ahoy", "toys", "🏴‍☠️"], ["Ava", "family", "👧"],
+    ["oboe", "toys", "🎵"],
   ]),
   ...w("C1V1C1V2", [
     ["mommy", "family", "👩"], ["daddy", "family", "👨"], ["baby", "family", "👶"], ["puppy", "animals", "🐶"],

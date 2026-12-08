@@ -184,7 +184,7 @@
   "clover": {
     "src": "/photos/clover.webp",
     "source": "https://pixabay.com/photos/lucky-clover-clover-happiness-437259/",
-    "tags": "lucky clover, clover, happiness, four leaf clover, lucky charm, vierbl\u00e4ttrig, symbol of good luck, four wood sorrel, green, isolated, clover, clover, clover, clover, clover"
+    "tags": "lucky clover, clover, happiness, four leaf clover, lucky charm, vierblättrig, symbol of good luck, four wood sorrel, green, isolated, clover, clover, clover, clover, clover"
   },
   "cob": {
     "src": "/photos/cob.webp",
@@ -429,7 +429,7 @@
   "lock": {
     "src": "/photos/lock.webp",
     "source": "https://pixabay.com/photos/padlock-blue-pink-yellow-lock-2085188/",
-    "tags": "padlock, blue, pink, yellow, lock, combination lock, colors, travel, v\u00e4skl\u00e5s, padlock, lock, combination lock, combination lock, combination lock, combination lock, combination lock"
+    "tags": "padlock, blue, pink, yellow, lock, combination lock, colors, travel, väsklås, padlock, lock, combination lock, combination lock, combination lock, combination lock, combination lock"
   },
   "lollipop": {
     "src": "/photos/lollipop.webp",
@@ -480,8 +480,9 @@
   },
   "muffin": {
     "src": "/photos/muffin.webp",
-    "source": "https://pixabay.com/photos/cupcake-chocolate-sweets-dessert-261666/",
-    "tags": "cupcake, chocolate, sweets, dessert, food, cocoa, taste, sweet, sweet dish, the sweetness, pastries, muffin"
+    "source": "User-uploaded image-44.png (reviewed native-resolution crop)",
+    "tags": "muffin",
+    "assetPointer": "src/assets/word-photos/muffin-image44.webp.asset.json"
   },
   "mug": {
     "src": "/photos/mug.webp",
@@ -672,7 +673,7 @@
   "sausage": {
     "src": "/photos/sausage.webp",
     "source": "https://pixabay.com/photos/cracker-sausage-pepper-beiser-5120405/",
-    "tags": "cracker, sausage, pepper beiser, crackwurst, snack, breakfast, salami, erh\u00e4hrung, bread time, sausage, sausage, sausage, sausage, sausage, salami, salami"
+    "tags": "cracker, sausage, pepper beiser, crackwurst, snack, breakfast, salami, erhährung, bread time, sausage, sausage, sausage, sausage, sausage, salami, salami"
   },
   "scissors": {
     "src": "/photos/scissors.webp",
@@ -755,7 +756,7 @@
   "wagon": {
     "src": "/photos/wagon.webp",
     "source": "https://pixabay.com/photos/train-log-cart-passenger-train-590466/",
-    "tags": "train, log cart, passenger train, goods wagons, toy, gift, christmas gift, old, antique, collector's item, m\u00e4rklin, metal, technology, iron, black, green, gray, toy maker, swabian, market leader, m\u00e4rklin metal, toy story, train, train, train, train, train, toy"
+    "tags": "train, log cart, passenger train, goods wagons, toy, gift, christmas gift, old, antique, collector's item, märklin, metal, technology, iron, black, green, gray, toy maker, swabian, market leader, märklin metal, toy story, train, train, train, train, train, toy"
   },
   "zip": {
     "src": "/photos/zip.webp",
@@ -1106,9 +1107,9 @@
   },
   "tent": {
     "src": "/photos/tent.webp",
-    "source": "User-uploaded t_pic.png",
+    "source": "User-uploaded t_pic.png (reviewed native-resolution crop)",
     "tags": "tent",
-    "assetPointer": "src/assets/word-photos/tent.webp.asset.json"
+    "assetPointer": "src/assets/word-photos/tent-recrop.webp.asset.json"
   },
   "tiger": {
     "src": "/photos/tiger.webp",
@@ -1184,9 +1185,9 @@
   },
   "car": {
     "src": "/photos/car.webp",
-    "source": "User-uploaded k_pic.png",
+    "source": "User-uploaded k_pic.png (reviewed native-resolution crop)",
     "tags": "car",
-    "assetPointer": "src/assets/word-photos/car.webp.asset.json"
+    "assetPointer": "src/assets/word-photos/car-recrop.webp.asset.json"
   },
   "chicken": {
     "src": "/photos/chicken.webp",
@@ -1838,9 +1839,9 @@
   },
   "shelf": {
     "src": "/photos/shelf.webp",
-    "source": "User-uploaded image-22.png",
+    "source": "User-uploaded image-30.png (reviewed native-resolution crop)",
     "tags": "shelf",
-    "assetPointer": "src/assets/word-photos/shelf.webp.asset.json"
+    "assetPointer": "src/assets/word-photos/shelf-recrop.webp.asset.json"
   },
   "calf": {
     "src": "/photos/calf.webp",
@@ -2000,9 +2001,9 @@
   },
   "cheetah": {
     "src": "/photos/cheetah.webp",
-    "source": "User-uploaded image-28.png",
+    "source": "User-uploaded image-28.png (reviewed native-resolution crop)",
     "tags": "cheetah",
-    "assetPointer": "src/assets/word-photos/cheetah.webp.asset.json"
+    "assetPointer": "src/assets/word-photos/cheetah-recrop.webp.asset.json"
   },
   "chalk": {
     "src": "/photos/chalk.webp",
@@ -2168,9 +2169,9 @@
   },
   "sunshine": {
     "src": "/photos/sunshine.webp",
-    "source": "User-uploaded image-30.png",
+    "source": "User-uploaded image-30.png (reviewed native-resolution crop)",
     "tags": "sunshine",
-    "assetPointer": "src/assets/word-photos/sunshine.webp.asset.json"
+    "assetPointer": "src/assets/word-photos/sunshine-recrop.webp.asset.json"
   },
   "fashion": {
     "src": "/photos/fashion.webp",
@@ -2192,9 +2193,9 @@
   },
   "dish": {
     "src": "/photos/dish.webp",
-    "source": "User-uploaded image-30.png",
+    "source": "User-uploaded image-30.png (reviewed native-resolution crop)",
     "tags": "dish",
-    "assetPointer": "src/assets/word-photos/dish.webp.asset.json"
+    "assetPointer": "src/assets/word-photos/dish-recrop.webp.asset.json"
   },
   "trash": {
     "src": "/photos/trash.webp",
@@ -2798,9 +2799,9 @@
   },
   "goat": {
     "src": "/photos/goat.webp",
-    "source": "User-uploaded image-35.png (reviewed native-resolution crop)",
+    "source": "User-uploaded image-44.png (reviewed native-resolution crop)",
     "tags": "goat",
-    "assetPointer": "src/assets/word-photos/goat-remaining.webp.asset.json"
+    "assetPointer": "src/assets/word-photos/goat-image44.webp.asset.json"
   },
   "girl": {
     "src": "/photos/girl.webp",
@@ -3245,5 +3246,226 @@
     "source": "User-uploaded image-43.png (reviewed native-resolution crop)",
     "tags": "nobody",
     "assetPointer": "src/assets/word-photos/nobody-remaining.webp.asset.json"
+  },
+  "ache": {
+    "src": "/photos/boo-boo.webp",
+    "source": "Shared verified local photo: boo-boo",
+    "tags": "ache",
+    "assetPointer": "src/assets/word-photos/boo-boo.webp.asset.json",
+    "aliasOf": "boo-boo"
+  },
+  "all done": {
+    "src": "/photos/all-done.webp",
+    "source": "User-uploaded image-46.png (reviewed native-resolution crop)",
+    "tags": "all done",
+    "assetPointer": "src/assets/word-photos/all-done-shape46.webp.asset.json"
+  },
+  "away": {
+    "src": "/photos/away.webp",
+    "source": "User-uploaded image-45.png (reviewed native-resolution crop)",
+    "tags": "away",
+    "assetPointer": "src/assets/word-photos/away-shape45.webp.asset.json"
+  },
+  "bunny hop": {
+    "src": "/photos/bunny.webp",
+    "source": "Shared verified local photo: bunny",
+    "tags": "bunny hop",
+    "assetPointer": "src/assets/word-photos/bunny.webp.asset.json",
+    "aliasOf": "bunny"
+  },
+  "bye mama": {
+    "src": "/photos/mama.webp",
+    "source": "Shared verified local photo: mama",
+    "tags": "bye mama",
+    "assetPointer": "src/assets/word-photos/mama.webp.asset.json",
+    "aliasOf": "mama"
+  },
+  "choo-choo": {
+    "src": "/photos/train.webp",
+    "source": "Shared verified local photo: train",
+    "tags": "choo-choo",
+    "assetPointer": "src/assets/word-photos/train.webp.asset.json",
+    "aliasOf": "train"
+  },
+  "dad": {
+    "src": "/photos/daddy.webp",
+    "source": "Shared verified local photo: daddy",
+    "tags": "dad",
+    "assetPointer": "src/assets/word-photos/daddy-remaining.webp.asset.json",
+    "aliasOf": "daddy"
+  },
+  "dada": {
+    "src": "/photos/daddy.webp",
+    "source": "Shared verified local photo: daddy",
+    "tags": "dada",
+    "assetPointer": "src/assets/word-photos/daddy-remaining.webp.asset.json",
+    "aliasOf": "daddy"
+  },
+  "day": {
+    "src": "/photos/day.webp",
+    "source": "User-uploaded image-45.png (reviewed native-resolution crop)",
+    "tags": "day",
+    "assetPointer": "src/assets/word-photos/day-shape45.webp.asset.json"
+  },
+  "doggie": {
+    "src": "/photos/dog.webp",
+    "source": "Shared verified local photo: dog",
+    "tags": "doggie",
+    "assetPointer": "src/assets/word-photos/dog-remaining.webp.asset.json",
+    "aliasOf": "dog"
+  },
+  "go": {
+    "src": "/photos/go.webp",
+    "source": "User-uploaded image-45.png (reviewed native-resolution crop)",
+    "tags": "go",
+    "assetPointer": "src/assets/word-photos/go-shape45.webp.asset.json"
+  },
+  "go out": {
+    "src": "/photos/go-out.webp",
+    "source": "User-uploaded image-46.png (reviewed native-resolution crop)",
+    "tags": "go out",
+    "assetPointer": "src/assets/word-photos/go-out-shape46.webp.asset.json"
+  },
+  "happy cat": {
+    "src": "/photos/cat.webp",
+    "source": "Shared verified local photo: cat",
+    "tags": "happy cat",
+    "assetPointer": "src/assets/word-photos/cat.webp.asset.json",
+    "aliasOf": "cat"
+  },
+  "help me": {
+    "src": "/photos/help-me.webp",
+    "source": "User-uploaded image-46.png (reviewed native-resolution crop)",
+    "tags": "help me",
+    "assetPointer": "src/assets/word-photos/help-me-shape46.webp.asset.json"
+  },
+  "hi": {
+    "src": "/photos/hand.webp",
+    "source": "Shared verified local photo: hand",
+    "tags": "hi",
+    "assetPointer": "src/assets/word-photos/hand-remaining.webp.asset.json",
+    "aliasOf": "hand"
+  },
+  "honey pot": {
+    "src": "/photos/honey.webp",
+    "source": "Shared verified local photo: honey",
+    "tags": "honey pot",
+    "assetPointer": "src/assets/word-photos/honey.webp.asset.json",
+    "aliasOf": "honey"
+  },
+  "kitty cat": {
+    "src": "/photos/cat.webp",
+    "source": "Shared verified local photo: cat",
+    "tags": "kitty cat",
+    "assetPointer": "src/assets/word-photos/cat.webp.asset.json",
+    "aliasOf": "cat"
+  },
+  "melon": {
+    "src": "/photos/melon.webp",
+    "source": "User-uploaded image-44.png (reviewed native-resolution crop)",
+    "tags": "melon",
+    "assetPointer": "src/assets/word-photos/melon-image44.webp.asset.json"
+  },
+  "more please": {
+    "src": "/photos/more-please.webp",
+    "source": "User-uploaded image-46.png (reviewed native-resolution crop)",
+    "tags": "more please",
+    "assetPointer": "src/assets/word-photos/more-please-shape46.webp.asset.json"
+  },
+  "mud": {
+    "src": "/photos/mud.webp",
+    "source": "User-uploaded image-44.png (reviewed native-resolution crop)",
+    "tags": "mud",
+    "assetPointer": "src/assets/word-photos/mud-image44.webp.asset.json"
+  },
+  "mummy": {
+    "src": "/photos/mommy.webp",
+    "source": "Shared verified local photo: mommy",
+    "tags": "mummy",
+    "assetPointer": "src/assets/word-photos/mommy.webp.asset.json",
+    "aliasOf": "mommy"
+  },
+  "my turn": {
+    "src": "/photos/my-turn.webp",
+    "source": "User-uploaded image-46.png (reviewed native-resolution crop)",
+    "tags": "my turn",
+    "assetPointer": "src/assets/word-photos/my-turn-shape46.webp.asset.json"
+  },
+  "nanny": {
+    "src": "/photos/goat.webp",
+    "source": "Shared verified local photo: goat",
+    "tags": "nanny",
+    "assetPointer": "src/assets/word-photos/goat-image44.webp.asset.json",
+    "aliasOf": "goat"
+  },
+  "off": {
+    "src": "/photos/off.webp",
+    "source": "User-uploaded image-45.png (reviewed native-resolution crop)",
+    "tags": "off",
+    "assetPointer": "src/assets/word-photos/off-shape45.webp.asset.json"
+  },
+  "on": {
+    "src": "/photos/on.webp",
+    "source": "User-uploaded image-45.png (reviewed native-resolution crop)",
+    "tags": "on",
+    "assetPointer": "src/assets/word-photos/on-shape45.webp.asset.json"
+  },
+  "open it": {
+    "src": "/photos/open-it.webp",
+    "source": "User-uploaded image-46.png (reviewed native-resolution crop)",
+    "tags": "open it",
+    "assetPointer": "src/assets/word-photos/open-it-shape46.webp.asset.json"
+  },
+  "papa": {
+    "src": "/photos/daddy.webp",
+    "source": "Shared verified local photo: daddy",
+    "tags": "papa",
+    "assetPointer": "src/assets/word-photos/daddy-remaining.webp.asset.json",
+    "aliasOf": "daddy"
+  },
+  "peep": {
+    "src": "/photos/bird.webp",
+    "source": "Shared verified local photo: bird",
+    "tags": "peep",
+    "assetPointer": "src/assets/word-photos/bird.webp.asset.json",
+    "aliasOf": "bird"
+  },
+  "pop": {
+    "src": "/photos/balloon.webp",
+    "source": "Shared verified local photo: balloon",
+    "tags": "pop",
+    "assetPointer": "src/assets/word-photos/balloon.webp.asset.json",
+    "aliasOf": "balloon"
+  },
+  "see": {
+    "src": "/photos/see.webp",
+    "source": "User-uploaded image-45.png (reviewed native-resolution crop)",
+    "tags": "see",
+    "assetPointer": "src/assets/word-photos/see-shape45.webp.asset.json"
+  },
+  "teddy bed": {
+    "src": "/photos/teddy.webp",
+    "source": "Shared verified local photo: teddy",
+    "tags": "teddy bed",
+    "assetPointer": "src/assets/word-photos/teddy.webp.asset.json",
+    "aliasOf": "teddy"
+  },
+  "uh-oh": {
+    "src": "/photos/uh-oh.webp",
+    "source": "User-uploaded image-45.png (reviewed native-resolution crop)",
+    "tags": "uh-oh",
+    "assetPointer": "src/assets/word-photos/uh-oh-shape45.webp.asset.json"
+  },
+  "up": {
+    "src": "/photos/up.webp",
+    "source": "User-uploaded image-45.png (reviewed native-resolution crop)",
+    "tags": "up",
+    "assetPointer": "src/assets/word-photos/up-shape45.webp.asset.json"
+  },
+  "want more": {
+    "src": "/photos/want-more.webp",
+    "source": "User-uploaded image-46.png (reviewed native-resolution crop)",
+    "tags": "want more",
+    "assetPointer": "src/assets/word-photos/want-more-shape46.webp.asset.json"
   }
 }
